@@ -3,30 +3,8 @@
   "uid": "100000000",
   "nickname": "テストプレイヤー",
   "level": 70,
-  "world_level": 6,
-  "friend_count": 0,
-  "avatar": {
-   "id": "201014",
-   "name": "セイバー",
-   "icon": "icon/avatar/1014.png"
-  },
   "signature": "",
-  "is_display": true,
-  "space_info": {
-   "memory_data": {
-    "level": 0,
-    "chaos_id": null,
-    "chaos_level": 0,
-    "chaos_star_count": 0
-   },
-   "universe_level": 9,
-   "avatar_count": 95,
-   "light_cone_count": 140,
-   "relic_count": 2385,
-   "achievement_count": 872,
-   "book_count": 225,
-   "music_count": 56
-  }
+  "friend_count": 0
  },
  "characters": [
   {

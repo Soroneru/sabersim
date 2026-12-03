@@ -54,11 +54,10 @@ ERROR_TEXT = {
 class FetchError(RuntimeError):
     """取得の失敗。code は HTTP ステータス、または 'timeout' / 'network' / 'invalid'。"""
 
-    def __init__(self, code, message: str, url: str = ""):
+    def __init__(self, code, message: str):
         super().__init__(message)
         self.code = code
         self.message = message
-        self.url = url
 
 
 @dataclass
@@ -75,7 +74,7 @@ class Fetcher:
                  clock: Callable[[], float] = time.monotonic):
         self._client = httpx.Client(transport=transport, timeout=timeout,
                                     headers={"User-Agent": USER_AGENT},
-                                    follow_redirects=True)
+                                    follow_redirects=False, trust_env=False)
         self.min_interval = min_interval
         self.backoff = backoff
         self._sleep = sleep
@@ -110,24 +109,23 @@ class Fetcher:
             self._wait_turn(host)
             try:
                 resp = self._client.get(url)
-            except httpx.TimeoutException as e:
-                raise FetchError("timeout", f"{label} の応答がありません（{TIMEOUT:.0f} 秒でタイムアウト）",
-                                 url) from e
+            except httpx.TimeoutException:
+                raise FetchError("timeout", f"{label} の応答がありません（{TIMEOUT:.0f} 秒でタイムアウト）") from None
             except httpx.HTTPError as e:
                 raise FetchError("network", f"{label} に接続できません（{type(e).__name__}）。"
-                                            "ネットワークを確認してください", url) from e
+                                            "ネットワークを確認してください") from None
             status = resp.status_code
             if (status == 429 or status >= 500) and attempt < MAX_RETRIES:
                 self._sleep(self.backoff * (2 ** attempt))
                 attempt += 1
                 continue
-            if status >= 400:
+            if not resp.is_success:
                 reason = texts.get(status, "想定外の応答です")
-                raise FetchError(status, f"{label} {status}: {reason}", url)
+                raise FetchError(status, f"{label} {status}: {reason}")
             try:
                 data = resp.json()
-            except ValueError as e:
-                raise FetchError("invalid", f"{label} の応答が JSON ではありません", url) from e
+            except ValueError:
+                raise FetchError("invalid", f"{label} の応答が JSON ではありません") from None
             break
 
         life = ttl if ttl is not None else DEFAULT_TTL

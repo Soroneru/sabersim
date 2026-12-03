@@ -16,9 +16,14 @@ def test_server_end_to_end(tmp_path, monkeypatch):
     from hsrgui import server
     importlib.reload(server)
     from fastapi.testclient import TestClient
-    c = TestClient(server.app)
+    c = TestClient(server.app, base_url="http://127.0.0.1:8765")
 
     assert "elements" in c.get("/api/meta").json()
+    assert c.get("/api/profiles").headers["cache-control"] == "no-store"
+    assert c.get("/api/profiles", headers={"Host": "example.test"}).status_code == 400
+    assert c.get("/api/profiles", headers={"Sec-Fetch-Site": "cross-site"}).status_code == 403
+    assert c.get("/api/profiles", headers={"Origin": "http://127.0.0.1:9000"}).status_code == 403
+    assert c.get("/api/profiles", headers={"Origin": str(c.base_url)}).json() == []
     ws = c.get("/api/workspace").json()
     assert ws["solvers"] and ws["problem"]["parties"]
     prev = c.post("/api/preview/party", json=ws["problem"]["parties"][0]).json()

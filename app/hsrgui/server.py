@@ -7,10 +7,12 @@ import json
 import multiprocessing as mp
 from typing import Any, Optional
 
-from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from . import __version__, paths
 from . import assets, bridge, equipment, names
@@ -30,6 +32,29 @@ _processes: dict[str, mp.Process] = {}
 app = FastAPI(title="HSR 最速撃破シミュレーター", version=__version__)
 from .whatif_api import router as _whatif_router
 app.include_router(_whatif_router)
+
+
+@app.middleware("http")
+async def protect_local_api(request: Request, call_next):
+    if not request.url.path.startswith("/api/"):
+        return await call_next(request)
+    origin = request.headers.get("origin")
+    site = request.headers.get("sec-fetch-site")
+    if ((origin is not None and origin != f"http://{request.headers['host']}")
+            or site in ("same-site", "cross-site")):
+        return JSONResponse(status_code=403, content={"detail": "別オリジンからのアクセスは受け付けません"})
+    response = await call_next(request)
+    response.headers.setdefault("Cache-Control", "no-store")
+    return response
+
+
+# Vite の同一オリジンプロキシでは localhost も使う。
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(_request: Request, _exc: RequestValidationError):
+    return JSONResponse(status_code=422, content={"detail": "入力の形式を確認してください"})
 
 
 def _recover_stale_runs() -> None:
@@ -194,14 +219,14 @@ def fetch_profile(req: FetchRequest) -> dict:
     except ProfileError as exc:
         raise HTTPException(400, str(exc))
     except Exception as exc:
-        raise HTTPException(500, f"取り込みに失敗しました: {type(exc).__name__}: {exc}")
+        raise HTTPException(500, f"取り込みに失敗しました（{type(exc).__name__}）") from None
     detail = _profile_detail(profile)
     detail["cached"] = cached
     try:
         detail["inventory"] = equipment.inventory_store().merge_import(
             profile["uid"], profile["id"], profile["data"]["characters"])
-    except Exception as exc:  # 所持品の更新に失敗しても取り込み自体は成功として返す
-        detail["inventory"] = {"error": f"{type(exc).__name__}: {exc}"}
+    except Exception:  # 所持品の更新に失敗しても取り込み自体は成功として返す
+        detail["inventory"] = {"error": "所持品の更新に失敗しました"}
     return detail
 
 
@@ -285,8 +310,8 @@ def get_roster(uid: str) -> dict:
     try:
         roster = bridge.profile_store().roster(uid)
         seen = bridge.last_seen_loadouts(uid)
-    except (ValueError, OSError) as exc:
-        raise HTTPException(400, str(exc))
+    except (ValueError, OSError):
+        raise HTTPException(400, "取り込みデータを読み込めませんでした") from None
     chars = [{"avatar_id": aid, "name": assets.display_name(rec.get("character_name")),
               "fetched_at": prof["fetched_at"], "loadout": seen[str(aid)].model_dump()}
              for aid, (rec, prof) in roster.items()]
@@ -506,9 +531,6 @@ if paths.WEB_DIST_DIR.exists():
 
     @app.get("/{full_path:path}")
     def spa(full_path: str):
-        target = paths.WEB_DIST_DIR / full_path
-        if full_path and target.is_file() and paths.WEB_DIST_DIR in target.resolve().parents:
-            return FileResponse(target)
         # index.html は毎回確かめさせる。キャッシュされると、GUI を作り直した後も
         # 古い画面（古い assets/*.js）が読み込まれ、新しいサーバーと噛み合わなくなる
         return FileResponse(paths.WEB_DIST_DIR / "index.html",

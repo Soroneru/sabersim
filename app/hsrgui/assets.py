@@ -46,6 +46,8 @@ PATH_ICON = {
 }
 
 _SAFE = re.compile(r"^[A-Za-z0-9_\-]{1,64}$")
+_GAME_ID = re.compile(r"[0-9]{1,5}")
+_CHARACTER_IMAGE = re.compile(r"(?:icon/character|image/character_preview)/[0-9]{1,5}\.png")
 _lock = threading.Lock()
 RETRY_AFTER = 60.0          # 取得に失敗した URL は、この秒数のあいだ取りに行かない
 _failed: dict[str, float] = {}   # URL → 失敗した時刻
@@ -129,15 +131,18 @@ def icon_path(kind: str, key: str, characters: Optional[dict] = None,
         # "308_1"（セット_部位の番号）か "308"（セットのアイコン）
         return f"icon/relic/{key}.png" if re.fullmatch(r"\d{3}(_[0-5])?", key) else None
     if kind == "lightcone":
-        return f"icon/light_cone/{key}.png" if key.isdigit() else None
+        return f"icon/light_cone/{key}.png" if _GAME_ID.fullmatch(key) else None
     if kind in ("unit", "preview"):
         aid = avatar_id_for(key, characters, enka_ids)
-        if aid is None:
+        if aid is None or not _GAME_ID.fullmatch(aid):
             return None
         chars = characters if characters is not None else _characters()
+        info = chars.get(aid) or {}
         if kind == "preview":
-            return (chars.get(aid) or {}).get("preview") or f"image/character_preview/{aid}.png"
-        return (chars.get(aid) or {}).get("icon") or f"icon/character/{aid}.png"
+            rel = info.get("preview") or f"image/character_preview/{aid}.png"
+        else:
+            rel = info.get("icon") or f"icon/character/{aid}.png"
+        return rel if isinstance(rel, str) and _CHARACTER_IMAGE.fullmatch(rel) else None
     return None
 
 
@@ -154,12 +159,15 @@ def _download(url: str) -> bytes:
 
 def get(kind: str, key: str, download: Callable[[str], bytes] = _download) -> Optional[Path]:
     """アイコン画像のローカルファイル。初回は取得して保存する。取れなければ None。"""
-    if kind not in KINDS or not _SAFE.match(key or ""):
+    if kind not in KINDS or not _SAFE.fullmatch(key or ""):
         return None
     rel = icon_path(kind, key)
     if rel is None:
         return None
-    dest = cache_dir() / rel
+    root = cache_dir().resolve()
+    dest = (root / rel).resolve()
+    if not dest.is_relative_to(root):
+        return None
     if dest.exists():
         return dest
     url = RES_ROOT + rel

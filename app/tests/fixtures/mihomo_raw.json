@@ -1,26 +1,12 @@
 {
  "detailInfo": {
   "uid": 100000000,
-  "level": 70,
-  "gender": 2,
-  "headIcon": 0,
   "nickname": "テストプレイヤー",
-  "platform": "PC",
+  "level": 70,
   "signature": "",
-  "recordInfo": {
-   "bookCount": 225,
-   "musicCount": 56,
-   "relicCount": 2385,
-   "avatarCount": 95,
-   "challengeInfo": {},
-   "equipmentCount": 140,
-   "achievementCount": 872,
-   "maxRogueChallengeScore": 9
-  },
-  "worldLevel": 6,
   "friendCount": 0,
+  "headIcon": 0,
   "personalCardId": 0,
-  "isDisplayAvatar": true,
   "assistAvatarList": [
    {
     "rank": 6,
@@ -1988,41 +1974,6 @@
      }
     ]
    }
-  ],
-  "privacySettingInfo": {
-   "displayDiary": true,
-   "displayRecord": true,
-   "displayCollection": true,
-   "displayRecordTeam": true,
-   "displayOnlineStatus": true
-  }
- },
- "developmentInfo": [
-  {
-   "type": "DEVELOPMENT_MEMORY_CHALLENGE",
-   "param6": {
-    "challengeId": 5513
-   },
-   "timestamp": "1793656613"
-  },
-  {
-   "type": "DEVELOPMENT_GRID_FIGHT_DIVISION",
-   "param10": {
-    "divisionId": 20601
-   },
-   "timestamp": "1794727421"
-  },
-  {
-   "type": "DEVELOPMENT_GRID_FIGHT_GAMEPLAY",
-   "param11": {
-    "contentId": 20501
-   },
-   "timestamp": "1794727421"
-  },
-  {
-   "type": "DEVELOPMENT_UNLOCK_AVATAR",
-   "param7": 1511,
-   "timestamp": "1794727946"
-  }
- ]
+  ]
+ }
 }

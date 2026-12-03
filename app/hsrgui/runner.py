@@ -10,7 +10,6 @@ from __future__ import annotations
 import json
 import os
 import time
-import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -208,9 +207,8 @@ def job_main(run_path: str) -> None:
                             f" / 戦闘 {result['stats']['battles']} 回 / {result['stats']['seconds']} 秒")
     except Exception as exc:  # 失敗も結果として残す
         run["status"] = "failed"
-        run["error"] = f"{type(exc).__name__}: {exc}"
+        run["error"] = f"探索に失敗しました（{type(exc).__name__}）"
         events.emit("log", level="ERROR", message=run["error"])
-        events.emit("log", level="ERROR", message=traceback.format_exc()[-2000:])
     run["finished_at"] = _now()
     tmp = run_file.with_suffix(".tmp")
     tmp.write_text(json.dumps(run, ensure_ascii=False), encoding="utf-8")

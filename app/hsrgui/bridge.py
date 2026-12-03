@@ -77,7 +77,7 @@ def list_enka_files() -> list[str]:
 def _enka_path(name: str) -> Path:
     p = (ENKA_DIR / name).resolve()
     if p.parent != ENKA_DIR.resolve() or not p.exists():
-        raise ValueError(f"Enka の取り込みファイルが見つかりません: {name}")
+        raise ValueError("Enka の取り込みファイルが見つかりません")
     return p
 
 

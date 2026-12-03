@@ -98,6 +98,21 @@ def test_fetch_gives_up_after_two_retries():
     assert len(sleeps) == 2
 
 
+def test_fetch_stops_at_provider_redirect():
+    calls = []
+    url = adapters.ENKA_URL.format(uid=UID)
+
+    def handler(request):
+        calls.append(str(request.url))
+        return httpx.Response(302, headers={"Location": "https://example.test/new-endpoint"})
+
+    fetcher, _ = fake_fetcher(handler)
+    with pytest.raises(FetchError) as exc:
+        fetcher.get_json(url, provider="enka")
+    assert calls == [url]
+    assert UID not in str(exc.value)
+
+
 @pytest.mark.parametrize("code,text", [(400, "形式"), (404, "見つかりません"), (424, "メンテナンス")])
 def test_fetch_error_messages_are_japanese(code, text):
     f, _ = fake_fetcher(lambda r: httpx.Response(code))
@@ -234,7 +249,7 @@ def test_profile_rejects_bad_uid(store):
 
 
 def test_capture_sanitize_hides_uid():
-    from hsrgui.capture_fixtures import sanitize
+    from hsrgui.capture_fixtures import public_fixture, sanitize
     raw = {"uid": "840000001", "detailInfo": {"uid": 840000001, "nickname": "me", "signature": "hi",
                                                "owner": {"hash": "x"}, "level": 70,
                                                "friendCount": 28, "friend_count": 28}}
@@ -244,6 +259,12 @@ def test_capture_sanitize_hides_uid():
     assert out["detailInfo"]["friendCount"] == out["detailInfo"]["friend_count"] == 0
     assert out["detailInfo"]["nickname"] != "me" and out["detailInfo"]["signature"] == ""
     assert out["detailInfo"]["level"] == 70
+    parsed = {"player": {"uid": "840000001", "avatar": {"id": "201014"},
+                         "friends": [{"uid": "840000002"}], "space_info": {"avatar_count": 60}},
+              "characters": [{"id": "1014"}]}
+    assert public_fixture("mihomo_parsed", parsed, "840000001") == {
+        "player": {"uid": "100000000"}, "characters": [{"id": "1014"}],
+    }
 
 
 # ---------------- 敵プリセット（T2-07） ----------------
@@ -308,7 +329,9 @@ def test_server_profile_preset_compare_api(tmp_path, monkeypatch, res):
     f, _ = fake_fetcher(api_handler())
     monkeypatch.setattr(profiles_mod, "default_fetcher", lambda: f)
     bridge._stores.clear()
-    c = TestClient(server.app)
+    c = TestClient(server.app, base_url="http://127.0.0.1:8765")
+    invalid = c.post("/api/profiles/fetch", json={"uid": int(UID)})
+    assert invalid.status_code == 422 and UID not in invalid.text
 
     r = c.post("/api/profiles/fetch", json={"uid": "12ab", "source": "enka"})
     assert r.status_code == 400 and "UID" in r.json()["detail"]

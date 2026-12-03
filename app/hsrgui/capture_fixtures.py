@@ -5,13 +5,13 @@
   user_data/fixtures/<UID>/*.json   生の応答（UID・ニックネームを含む。Git に入れない）
   tests/fixtures/*.json             UID・ニックネーム・署名を伏せたもの（テストが読む）
 
-伏せる項目: UID（文字列・数値の両方）、nickname、signature、フレンド数、owner（Enka のアカウント連携）、
-headIcon / personalCardId / playerOutfit（プロフィール画像の選択）。
+公開用にはテストに使うフィールドだけを残し、UID・ニックネームなどをダミーにする。
 """
 
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,7 +24,11 @@ FIXTURE_DIR = paths.APP_DIR / "tests" / "fixtures"
 DUMMY_UID = "100000000"
 HIDDEN_KEYS = {"nickname": "テストプレイヤー", "signature": "", "owner": None,
                "headIcon": 0, "personalCardId": 0, "playerOutfit": None,
-               "friendCount": 0, "friend_count": 0}
+               "friendCount": 0, "friend_count": 0, "friendList": None, "friends": None}
+
+DETAIL_FIELDS = ("uid", "nickname", "level", "signature", "friendCount", "headIcon",
+                 "personalCardId", "assistAvatarList", "avatarDetailList")
+PLAYER_FIELDS = ("uid", "nickname", "level", "signature", "friend_count")
 
 TARGETS = {
     "enka": ENKA_URL,
@@ -52,7 +56,22 @@ def sanitize(obj, uid: str):
     return obj
 
 
+def public_fixture(name: str, raw: dict, uid: str) -> dict:
+    if name == "mihomo_parsed":
+        player = raw["player"]
+        data = {"player": {k: player[k] for k in PLAYER_FIELDS if k in player},
+                "characters": raw["characters"]}
+    else:
+        detail = raw["detailInfo"]
+        data = {"detailInfo": {k: detail[k] for k in DETAIL_FIELDS if k in detail}}
+        if name == "enka":
+            data.update(uid=DUMMY_UID, ttl=60, region="ASIA")
+    return sanitize(data, uid)
+
+
 def capture(uid: str, fetcher: Fetcher | None = None) -> list[Path]:
+    if not re.fullmatch(r"[0-9]{6,12}", uid):
+        raise ValueError("UID は 6〜12 桁の数字で入力してください")
     fetcher = fetcher or Fetcher()
     private = Path(paths.USER_DATA_DIR) / "fixtures" / uid
     private.mkdir(parents=True, exist_ok=True)
@@ -66,7 +85,8 @@ def capture(uid: str, fetcher: Fetcher | None = None) -> list[Path]:
         (private / f"{name}.json").write_text(json.dumps(raw, ensure_ascii=False, indent=1),
                                               encoding="utf-8")
         out = FIXTURE_DIR / f"{name}.json"
-        out.write_text(json.dumps(sanitize(raw, uid), ensure_ascii=False, indent=1), encoding="utf-8")
+        out.write_text(json.dumps(public_fixture(name, raw, uid), ensure_ascii=False, indent=1),
+                       encoding="utf-8")
         written.append(out)
 
     # 参照データ（StarRailRes）はフィクスチャのキャラ・装備の分だけ残す
@@ -94,7 +114,7 @@ def capture(uid: str, fetcher: Fetcher | None = None) -> list[Path]:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2 or not sys.argv[1].isdigit():
+    if len(sys.argv) != 2 or not re.fullmatch(r"[0-9]{6,12}", sys.argv[1]):
         print("使い方: python -m hsrgui.capture_fixtures <UID>", file=sys.stderr)
         sys.exit(2)
     for p in capture(sys.argv[1]):

@@ -1,15 +1,12 @@
 {
  "detailInfo": {
-  "worldLevel": 6,
-  "privacySettingInfo": {
-   "displayCollection": true,
-   "displayRecord": true,
-   "displayRecordTeam": true,
-   "displayOnlineStatus": true,
-   "displayDiary": true
-  },
-  "headIcon": 0,
+  "uid": 100000000,
+  "nickname": "テストプレイヤー",
+  "level": 70,
   "signature": "",
+  "friendCount": 0,
+  "headIcon": 0,
+  "personalCardId": 0,
   "avatarDetailList": [
    {
     "relicList": [
@@ -3310,86 +3307,9 @@
     ],
     "avatarId": 1407
    }
-  ],
-  "platform": "PC",
-  "recordInfo": {
-   "achievementCount": 872,
-   "bookCount": 225,
-   "avatarCount": 56,
-   "equipmentCount": 95,
-   "musicCount": 140,
-   "relicCount": 2385,
-   "challengeInfo": {},
-   "maxRogueChallengeScore": 9
-  },
-  "uid": 100000000,
-  "level": 70,
-  "nickname": "テストプレイヤー",
-  "isDisplayAvatar": true,
-  "friendCount": 0,
-  "personalCardId": 0,
-  "playerDisplayArea": {
-   "normalDynamicList": [
-    {
-     "diceSlotId": 1600101,
-     "diyDynamicId": 295609
-    },
-    {
-     "diceSlotId": 1600102,
-     "diyDynamicId": 295606
-    },
-    {
-     "diceSlotId": 1600103,
-     "diyDynamicId": 295604
-    },
-    {
-     "diceSlotId": 1600104,
-     "diyDynamicId": 295603
-    },
-    {
-     "diceSlotId": 1600105,
-     "diyDynamicId": 295605
-    },
-    {
-     "diceSlotId": 1600201,
-     "diyDynamicId": 295124
-    }
-   ],
-   "photoDynamicList": [
-    {
-     "id": 1015,
-     "type": 1,
-     "slot": 1600301
-    },
-    {
-     "id": 1014,
-     "type": 1,
-     "slot": 1600302
-    },
-    {
-     "id": 2009,
-     "type": 4,
-     "slot": 1600303
-    },
-    {
-     "id": 1008,
-     "type": 4,
-     "slot": 1600304
-    },
-    {
-     "id": 23045,
-     "type": 3,
-     "slot": 1600305
-    },
-    {
-     "id": 23046,
-     "type": 3,
-     "slot": 1600306
-    }
-   ]
-  }
+  ]
  },
- "ttl": 60,
  "uid": "100000000",
+ "ttl": 60,
  "region": "ASIA"
 }

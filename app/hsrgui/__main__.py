@@ -1,6 +1,7 @@
 """起動: python -m hsrgui  （app/ フォルダで実行）"""
 
 import argparse
+import logging
 import multiprocessing
 import sys
 import threading
@@ -25,7 +26,11 @@ def main() -> None:
     if not args.no_browser:
         threading.Timer(1.5, lambda: webbrowser.open(url)).start()
     print(f"起動しました: {url}  （終了は Ctrl+C）", flush=True)
-    uvicorn.run(app, host="127.0.0.1", port=args.port, log_level="warning")
+    # HTTPX の INFO には取得元 URL（UID を含む）が出る。
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    logging.getLogger("httpcore").setLevel(logging.WARNING)
+    uvicorn.run(app, host="127.0.0.1", port=args.port, log_level="warning",
+                access_log=False, proxy_headers=False)
 
 
 if __name__ == "__main__":

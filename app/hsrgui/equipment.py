@@ -253,7 +253,7 @@ class InventoryStore:
 
     def path(self, uid: str) -> Path:
         if not UID_RE.fullmatch(str(uid or "")):
-            raise EquipmentError(f"不正な UID: {uid}")
+            raise EquipmentError("UID の形式が正しくありません")
         return self.dir / f"{uid}.json"
 
     def load(self, uid: str) -> dict:

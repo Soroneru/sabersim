@@ -73,7 +73,9 @@ export function ImportView() {
   const edit = useStore((s) => s.edit);
   const select = useStore((s) => s.select);
   const log = useStore((s) => s.log);
-  const [uid, setUid] = useState(() => localStorage.getItem("hsrgui.lastUid") ?? "");
+  const [uid, setUid] = useState("");
+  // 旧版がブラウザに残した UID を消す（今の版は UID をブラウザに保存しない）
+  useEffect(() => { localStorage.removeItem("hsrgui.lastUid"); }, []);
   const [source, setSource] = useState<"enka" | "mihomo">("enka");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -96,13 +98,12 @@ export function ImportView() {
     const u = uid.trim();
     if (!/^\d{6,12}$/.test(u)) { setErr("UID は 6〜12 桁の数字で入力してください"); return; }
     setBusy(true); setErr(null);
-    log("INFO", `${PROVIDER_LABEL[source]} から UID ${u} を取得しています…`);
+    log("INFO", `${PROVIDER_LABEL[source]} からプロフィールを取得しています…`);
     try {
       const p = await api.fetchProfile(u, source);
-      localStorage.setItem("hsrgui.lastUid", u);
       setCurrent(p); setPicked([]);
       await refreshProfiles();
-      log("INFO", `取得しました: ${p.nickname ?? ""}（${p.characters.length} キャラ）${p.cached ? " ※60秒以内の再取得のため前回の結果を表示" : ""}`);
+      log("INFO", `取得しました（${p.characters.length} キャラ）${p.cached ? " ※60秒以内の再取得のため前回の結果を表示" : ""}`);
     } catch (e) {
       const msg = (e as Error).message;
       setErr(msg);
@@ -160,7 +161,7 @@ export function ImportView() {
         <h3>取得 <Info>同じ UID は 60 秒以内なら前回の結果を返します。Mihomo で取ると、エンジンの計算値と
           ゲーム内の値を並べて確認できます。0.5% 以上ずれた値は黄色で示します（キットが常に掛ける効果を含むと、キャラ画面の表示とずれます）。取り込んだデータは user_data/ にだけ保存します。</Info></h3>
         <div className="form-row">
-          <label>UID <input className="uid-input" value={uid} inputMode="numeric" placeholder="例: 800000000"
+          <label>UID <input className="uid-input" value={uid} inputMode="numeric" autoComplete="off" placeholder="6〜12 桁"
             onChange={(e) => setUid(e.target.value.replace(/\D/g, ""))}
             onKeyDown={(e) => { if (e.key === "Enter") void doFetch(); }} /></label>
           <label>取得元

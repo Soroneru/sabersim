@@ -10,6 +10,7 @@ if not exist "%BUILD_PYTHON%" (
   call setup.bat
   if errorlevel 1 goto failed
 )
+"%BUILD_PYTHON%" -m pip install "pip>=26.2" || goto failed
 "%BUILD_PYTHON%" -m pip install -r app\requirements.txt "PyInstaller>=6,<7" || goto failed
 
 set "VERSION="

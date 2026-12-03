@@ -45,17 +45,17 @@ class ProfileStore:
 
     def path(self, profile_id: str) -> Path:
         if not PROFILE_RE.fullmatch(profile_id or ""):
-            raise ProfileError(f"不正なプロフィール ID: {profile_id}")
+            raise ProfileError("プロフィール ID の形式が正しくありません")
         return self.dir / f"{profile_id}.json"
 
     # ---- 取得 ----
     def fetch(self, uid: str, provider: str, fetcher: Optional[Fetcher] = None) -> tuple[dict, bool]:
         """API から取って保存する。戻り値は (プロフィール, キャッシュから返したか)。"""
         uid = str(uid).strip()
-        if not uid.isdigit() or not 6 <= len(uid) <= 12:
+        if not re.fullmatch(r"[0-9]{6,12}", uid):
             raise ProfileError("UID は 6〜12 桁の数字で入力してください")
         if provider not in adapters.PROVIDERS:
-            raise ProfileError(f"未対応の取得元です: {provider}")
+            raise ProfileError("未対応の取得元です")
         fetcher = fetcher or default_fetcher()
         url = (adapters.ENKA_URL if provider == "enka" else adapters.MIHOMO_URL).format(uid=uid)
         got = fetcher.get_json(url, provider=provider, ttl=60.0,
@@ -84,7 +84,7 @@ class ProfileStore:
     def load(self, profile_id: str) -> dict:
         path = self.path(profile_id)
         if not path.exists():
-            raise ProfileError(f"プロフィールが見つかりません: {profile_id}")
+            raise ProfileError("プロフィールが見つかりません")
         mtime = path.stat().st_mtime
         hit = self._cache.get(profile_id)
         if hit is not None and hit[0] == mtime:
@@ -145,7 +145,7 @@ class ProfileStore:
         for aid in members:
             rec = by_id.get(int(aid))
             if rec is None:
-                raise ProfileError(f"プロフィール {profile_id} にキャラ {aid} がいません")
+                raise ProfileError(f"取り込みデータにキャラ {aid} がいません")
             rec = dict(rec)
             rec["manual_delta"] = profile["overrides"].get(str(aid))
             out.append(rec)
@@ -172,7 +172,7 @@ class ProfileStore:
         for aid in members:
             hit = roster.get(int(aid))
             if hit is None:
-                raise ProfileError(f"UID {uid} の取り込みデータにキャラ {aid} がいません")
+                raise ProfileError(f"取り込みデータにキャラ {aid} がいません")
             rec, prof = hit
             rec = dict(rec)
             rec["manual_delta"] = prof["overrides"].get(str(aid))

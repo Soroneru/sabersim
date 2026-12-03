@@ -26,6 +26,7 @@ Enka はサブステータスだけ末尾の `Base` を落として返す（`Cri
 
 import argparse
 import json
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -75,19 +76,29 @@ class EnkaImportError(RuntimeError):
 # 取得
 # ============================================================
 
-def _get_json(url: str):
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def _get_json(url: str, open_url=urllib.request.urlopen):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    with open_url(req, timeout=TIMEOUT) as resp:
         return json.loads(resp.read())
 
 
 def fetch_enka(uid: str) -> dict:
+    if not re.fullmatch(r"[0-9]{6,12}", uid):
+        raise EnkaImportError("UID は 6〜12 桁の数字で入力してください")
     url = ENKA_ENDPOINT.format(uid=uid)
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect())
     try:
-        return _get_json(url)
+        return _get_json(url, opener.open)
     except urllib.error.HTTPError as e:
         reason = ENKA_ERRORS.get(e.code, "想定外の応答です")
-        raise EnkaImportError(f"Enka API {e.code}: {reason}（{url}）") from e
+        raise EnkaImportError(f"Enka API {e.code}: {reason}") from None
+    except (urllib.error.URLError, TimeoutError):
+        raise EnkaImportError("Enka に接続できませんでした") from None
 
 
 def fetch_res() -> dict:
@@ -360,8 +371,8 @@ def main(argv=None) -> int:
                         help="先頭から取り込むキャラ数（既定4。サポート枠 → 展示枠の順）")
     args = parser.parse_args(argv)
 
-    if not args.uid.isdigit():
-        print(f"UID は数字で指定してください: {args.uid!r}", file=sys.stderr)
+    if not re.fullmatch(r"[0-9]{6,12}", args.uid):
+        print("UID は 6〜12 桁の数字で入力してください", file=sys.stderr)
         return 2
     try:
         path = import_uid(args.uid, args.count)
