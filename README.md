@@ -8,13 +8,17 @@ UID で自分のキャラクターと装備を取り込み、編成や探索結�
 
 ## ダウンロードと起動
 
+Windows 用の実行ファイルは、公開後に [Releases](https://github.com/Soroneru/sabersimGUI/releases) からダウンロードできます。ZIP を展開し、フォルダ内の `sabersimGUI.exe` を起動します。Windows SmartScreen の警告が出たときは「詳細情報」→「実行」で起動できます。
+
+ブラウザで `http://127.0.0.1:8765/` が開きます。終了するには「sabersimGUI（閉じると終了）」のコンソールを閉じます。設定と探索結果は `%LOCALAPPDATA%\sabersimGUI` に保存されます。
+
+ソースコードから起動する場合は、次の手順を使います。
+
 1. Windows に Python 3.12 以上をインストールします。
 2. ソースコードの ZIP をダウンロードして展開します。
 3. 展開したフォルダで `run.bat` を実行します。初回は仮想環境の作成と依存パッケージのインストールに時間がかかります。
 
-ブラウザで `http://127.0.0.1:8765/` が開きます。終了するには起動したコンソールで Ctrl+C を押します。ポートを変更するには `run.bat --port 9000` を実行します。
-
-Windows 用の実行ファイルを公開した後は、[Releases](https://github.com/Soroneru/sabersimGUI/releases) の ZIP を展開し、`sabersimGUI.exe` を起動します。Windows SmartScreen の警告が出たときは「詳細情報」→「実行」で起動できます。
+ソースコードから起動した場合は、コンソールで Ctrl+C を押すと終了します。ポートを変更するには `run.bat --port 9000` を実行します。
 
 ## 使い方
 
