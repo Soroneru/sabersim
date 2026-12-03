@@ -1,0 +1,256 @@
+{
+  "jp": {
+    "characters": {
+      "1014": {
+        "name": "セイバー",
+        "tag": "saber"
+      },
+      "1217": {
+        "name": "フォフォ",
+        "tag": "huohuo"
+      },
+      "1403": {
+        "name": "トリビー",
+        "tag": "tribbie"
+      },
+      "1507": {
+        "name": "千冶・刃",
+        "tag": "mortenaxblade"
+      },
+      "1509": {
+        "name": "ギルガメッシュ",
+        "tag": "gilgamesh"
+      },
+      "1512": {
+        "name": "ロビン・夏空の歌",
+        "tag": "robinsummeretto"
+      },
+      "8007": {
+        "name": "{NICKNAME}",
+        "tag": "playerboy4"
+      },
+      "8008": {
+        "name": "{NICKNAME}",
+        "tag": "playergirl4"
+      },
+      "1001": {
+        "name": "三月なのか",
+        "tag": "mar7th"
+      }
+    },
+    "character_skills": {
+      "101404": {
+        "name": "竜の炉心"
+      },
+      "101407": {
+        "name": "騎士王の出陣"
+      },
+      "121703": {
+        "name": "シッポ・神鬼使役"
+      },
+      "121707": {
+        "name": "凶相・鬼物圧伏"
+      },
+      "150704": {
+        "name": "因果清算",
+        "desc": "「修羅の炎」"
+      },
+      "150707": {
+        "name": "十方不赦"
+      }
+    },
+    "character_skill_trees": {
+      "1014103": {
+        "name": "{RUBY_B#ほし}星{RUBY_E#}の{RUBY_B#かんむり}冠{RUBY_E#}"
+      },
+      "1403101": {
+        "name": "{RUBY_B#かべ}壁{RUBY_E#}の{RUBY_B#そと}外{RUBY_E#}の{RUBY_B#こひつじ}子羊{RUBY_E#}…"
+      },
+      "1507103": {
+        "name": "{RUBY_B#ばんさい}万淬{RUBY_E#}の{RUBY_B#こころ}心{RUBY_E#}"
+      }
+    },
+    "character_ranks": {
+      "101401": {
+        "name": "{RUBY_B#うしな}失{RUBY_E#}われた{RUBY_B#はくあ}白亜{RUBY_E#}の{RUBY_B#しろ}城{RUBY_E#}",
+        "desc": "「炉心共鳴」"
+      },
+      "101402": {
+        "name": "{RUBY_B#ちり}塵{RUBY_E#}に{RUBY_B#う}埋{RUBY_E#}もれた\n{RUBY_B#えんたく}円卓{RUBY_E#}の{RUBY_B#ちか}誓{RUBY_E#}い"
+      },
+      "101404": {
+        "name": "{RUBY_B#じゅうろく}十六{RUBY_E#}の{RUBY_B#よる}夜{RUBY_E#}にわたる\n{RUBY_B#ふゆ}冬{RUBY_E#}の{RUBY_B#かいこう}邂逅{RUBY_E#}"
+      },
+      "1121701": {
+        "name": "{RUBY_B#さいよう}歳陽{RUBY_E#}の{RUBY_B#よ}拠{RUBY_E#}り{RUBY_B#どころ}所{RUBY_E#}"
+      },
+      "1121702": {
+        "name": "{RUBY_B#じゃれい}邪霊{RUBY_E#}を{RUBY_B#やど}宿{RUBY_E#}した{RUBY_B#しっぽ}尻尾{RUBY_E#}",
+        "desc": "「厄払い」 「厄払い」"
+      },
+      "140304": {
+        "name": "{RUBY_B#こころかよ}心通{RUBY_E#}い{RUBY_B#あ}合{RUBY_E#}う{RUBY_B#やす}安{RUBY_E#}らぎ",
+        "desc": "「神の啓示」"
+      },
+      "150701": {
+        "name": "{RUBY_B#し}死{RUBY_E#}するまで、\nこの{RUBY_B#み}身{RUBY_E#}は{RUBY_B#な}成{RUBY_E#}らず",
+        "desc": "「無量忿怒」"
+      },
+      "150702": {
+        "name": "{RUBY_B#こころ}心{RUBY_E#}は{RUBY_B#しかい}死灰{RUBY_E#}の{RUBY_B#ごと}如{RUBY_E#}く、\nされど{RUBY_B#ほのお}炎{RUBY_E#}は{RUBY_B#き}消{RUBY_E#}えず"
+      }
+    },
+    "light_cones": {
+      "21015": {
+        "name": "決意は汗のように輝く"
+      }
+    },
+    "light_cone_ranks": {
+      "21015": {
+        "skill": "振り返って",
+        "desc": "「陥落」 「陥落」 「陥落」"
+      }
+    },
+    "relic_sets": {
+      "132": {
+        "name": "神業を探求する名匠",
+        "desc": [
+          "",
+          "「助燃」 「助燃」 「助燃」"
+        ]
+      }
+    },
+    "relics": {
+      "61321": {
+        "name": "名匠の炎獣面"
+      }
+    }
+  },
+  "en": {
+    "characters": {
+      "1014": {
+        "name": "Saber",
+        "tag": "saber"
+      },
+      "1217": {
+        "name": "Huohuo",
+        "tag": "huohuo"
+      },
+      "1403": {
+        "name": "Tribbie",
+        "tag": "tribbie"
+      },
+      "1507": {
+        "name": "Mortenax Blade",
+        "tag": "mortenaxblade"
+      },
+      "1509": {
+        "name": "Gilgamesh",
+        "tag": "gilgamesh"
+      },
+      "1512": {
+        "name": "Robin • Summeretto",
+        "tag": "robinsummeretto"
+      },
+      "8007": {
+        "name": "{NICKNAME}",
+        "tag": "playerboy4"
+      },
+      "8008": {
+        "name": "{NICKNAME}",
+        "tag": "playergirl4"
+      },
+      "1001": {
+        "name": "March 7th",
+        "tag": "mar7th"
+      }
+    },
+    "character_skills": {
+      "101404": {
+        "name": "Dragon Reactor Core"
+      },
+      "101407": {
+        "name": "Behold, the King of Knights"
+      },
+      "121703": {
+        "name": "Tail: Spiritual Domination"
+      },
+      "121707": {
+        "name": "Fiend: Impeachment of Evil"
+      },
+      "150704": {
+        "name": "All Karma Comes Due",
+        "desc": "\"Balefire Bind\""
+      },
+      "150707": {
+        "name": "Blade's Reach Spares None"
+      }
+    },
+    "character_skill_trees": {
+      "1014103": {
+        "name": "Crown of the Star"
+      },
+      "1403101": {
+        "name": "Lamb Outside the Wall..."
+      },
+      "1507103": {
+        "name": "Heart, Refined ad Infinitum"
+      }
+    },
+    "character_ranks": {
+      "101401": {
+        "name": "The Lost White Walls",
+        "desc": "\"Core Resonance.\""
+      },
+      "101402": {
+        "name": "The Lost Oath of the Round Table"
+      },
+      "101404": {
+        "name": "The Saga of Sixteen Winter Days"
+      },
+      "1121701": {
+        "name": "Anchored to Vessel, Specters Nestled"
+      },
+      "1121702": {
+        "name": "Sealed in Tail, Wraith Subdued",
+        "desc": "\"Divine Provision\" \"Divine Provision\""
+      },
+      "140304": {
+        "name": "Peace of Empathy Bond",
+        "desc": "\"Numinosity\""
+      },
+      "150701": {
+        "name": "Ere My Death, I Stood Unmade",
+        "desc": "\"Infinite Fury\""
+      },
+      "150702": {
+        "name": "Ash Was My Heart, Yet the Flame Stayed"
+      }
+    },
+    "light_cones": {
+      "21015": {
+        "name": "Resolution Shines As Pearls of Sweat"
+      }
+    },
+    "light_cone_ranks": {
+      "21015": {
+        "skill": "Glance Back",
+        "desc": "\"Ensnared,\" \"Ensnare\" \"Ensnared\""
+      }
+    },
+    "relic_sets": {
+      "132": {
+        "name": "Divine-Querying Master Smith",
+        "desc": [
+          "",
+          "\"Comburent\" \"Comburent\""
+        ]
+      }
+    },
+    "relics": {
+      "61321": {
+        "name": "Smith's Fire Beast Mask"
+      }
+    }
+  }
+}

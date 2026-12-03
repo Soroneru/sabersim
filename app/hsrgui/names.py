@@ -1,36 +1,17 @@
-"""画面に出す日本語名を、HoYoWiki の英語版・日本語版データの突き合わせで作る。
-
-エンジン（sabersim）のバフ名は英語版 wiki の正式名で付ける約束にしてある
-（例: "Core Resonance"、"Divine Provision"）。ここでは
-sabersim/docs/content/characters/<キャラ>/official/<日付>/{en-us,ja-jp}.json を読み、
-英語名 → 日本語名の対応表を自動で作る。キャラを追加して wiki データを取り込めば、
-辞書を手で書かなくても日本語名が出る。
-
-対応の取り方（同じキャラの同じ項目どうしを比べる）
-  - 軌跡（trace.points）はキー（A, B, B1 ...）が両言語で共通。
-    技名: 英語はタイトル、日本語は説明の見出し（h3 か先頭の太字）。
-    追加能力などの名前: どちらもタイトル。
-    1つの項目に技名が複数（通常攻撃と強化通常など）あれば出てくる順で対応させる。
-  - 星魂（summaryList）は並び順が共通。
-  - 説明文中の状態名: 英語の "..." と日本語の「...」を、同じ項目の中で出てくる順に
-    対応させる（数が合わないときは採らない）。
-バフ名に "#" を付けると、それより後ろは区別用の印で表示には使わない
-（同じ効果名で別のバフがあるとき。例: "Crown of the Star#skill"）。
-"""
+"""StarRailRes の共通 ID を使って、画面に表示する日本語名を引く。"""
 
 from __future__ import annotations
 
 import html
-import json
 import re
-from functools import lru_cache
-from pathlib import Path
+from collections.abc import Iterator
 
-from . import paths
+from . import assets, static_data
 
-CHAR_DIR = paths.SABERSIM_DIR / "docs" / "content" / "characters"
+import enka_party
 
-# wiki に載らない、ゲーム共通の用語（キャラに依らないもの）
+
+# ゲーム共通の用語（キャラに依らないもの）
 COMMON_TERMS = {
     "Taunt": "挑発",
     "Charge": "チャージ",
@@ -73,140 +54,85 @@ KIT_TERMS = {
     "Gilgamesh_strife": "王の争覇",
 }
 
-_SKILL_KIND_EN = {"Basic ATK", "Skill", "Ultimate", "Talent", "Technique", "Enhanced Basic ATK"}
+_MARKUP = re.compile(r"{RUBY_(?:B#[^}]*|E#)}|<[^>]+>")
+_EN_QUOTE = re.compile(r'"([^"]+)"')
+_JP_QUOTE = re.compile(r"「([^」]+)」")
+_EFFECT_FILES = {"character_skills", "character_skill_trees", "character_ranks",
+                 "light_cone_ranks", "relic_sets"}
 
 
-def snake(name: str) -> str:
-    """キット名（MortenaxBlade）→ wiki のフォルダ名（mortenax_blade）。"""
-    return re.sub(r"(?<!^)(?=[A-Z])", "_", name).lower()
+def _text(value: str) -> str:
+    return html.unescape(_MARKUP.sub("", value)).replace("\n", "").strip()
 
 
-def _ruby(h: str) -> str:
-    return re.sub(r'<custom-ruby data-ruby="([^"]*)"></custom-ruby>',
-                  lambda m: "".join(m.group(1).split("|")[0::2]), h or "")
+def _description_pairs(en: str | list[str], jp: str | list[str]) -> Iterator[tuple[str, str]]:
+    """同じ説明欄の引用を登場順で対応づける。1語の繰り返し回数の差は許す。"""
+    en = [en] if isinstance(en, str) else en
+    jp = [jp] if isinstance(jp, str) else jp
+    if len(en) != len(jp):
+        return
+    for en_desc, jp_desc in zip(en, jp):
+        en_terms = [s.strip(" .,") for s in _EN_QUOTE.findall(_text(en_desc))]
+        jp_terms = [s.strip() for s in _JP_QUOTE.findall(_text(jp_desc))]
+        if len(en_terms) == len(jp_terms):
+            yield from zip(en_terms, jp_terms)
+        elif len(set(en_terms)) == len(set(jp_terms)) == 1:
+            yield en_terms[0], jp_terms[0]
 
 
-def _text(h: str) -> str:
-    return html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", "", _ruby(h)))).strip()
+def _add_pair(pairs: dict[str, set[str]], english: str, japanese: str) -> None:
+    if english and japanese and english != japanese:
+        pairs.setdefault(english, set()).add(japanese)
 
 
-def _uniq(xs):
-    out = []
-    for x in xs:
-        if x and x not in out:
-            out.append(x)
-    return out
+def _unique_pairs(pairs: dict[str, set[str]]) -> dict[str, str]:
+    # 同じ英語名に異なる訳があるときは推測せず、英語表示に任せる。
+    return {en: next(iter(jp)) for en, jp in pairs.items() if len(jp) == 1}
 
 
-def _component(path: Path, cid: str):
-    d = json.loads(path.read_text(encoding="utf-8"))
-    for m in d["data"]["page"]["modules"]:
-        for c in m["components"]:
-            if c.get("component_id") == cid and c.get("data"):
-                return json.loads(c["data"])
-    return None
+def display_names() -> dict[str, dict[str, str]]:
+    """キット名・キャラの tag と、技や装備の英語名を日本語表示に対応づける。"""
+    data = static_data.load_names()
+    jp, en = data["jp"], data["en"]
+    characters: dict[str, str] = {}
+    titles: dict[str, set[str]] = {}
+    effects: dict[str, set[str]] = {}
 
+    jp_chars = jp.get("characters", {})
+    for info in jp_chars.values():
+        name = assets.display_name(_text(info.get("name", "")))
+        if name and info.get("tag"):
+            characters[info["tag"]] = name
+    for avatar_id, factory in enka_party._load_ids()["characters"].items():
+        name = assets.display_name(_text(jp_chars.get(avatar_id, {}).get("name", "")))
+        if name:
+            key = "".join(word.capitalize() for word in factory.split("_"))
+            if factory == "trailblazer_remembrance":
+                name += "・記憶"
+            characters.setdefault(key, name)
 
-def _latest(char_dir: Path, lang: str) -> Path | None:
-    pages = sorted(char_dir.glob(f"official/*/{lang}.json"))
-    return pages[-1] if pages else None
-
-
-def _paragraphs(h: str) -> list[tuple[bool, str]]:
-    """説明 HTML を段落に分け、(見出しらしいか, 文字列) の列にする。"""
-    out = []
-    for m in re.finditer(r"<(h3|p)>(.*?)</\1>", _ruby(h), re.S):
-        tag, body = m.group(1), m.group(2)
-        t = _text(body)
-        if not t:
-            continue
-        heading = tag == "h3" or (re.fullmatch(r"\s*(<span[^>]*>)*\s*<strong>.*</strong>\s*(</span>)*\s*", body, re.S)
-                                  is not None)
-        out.append((heading, t))
-    return out
-
-
-def _skill_names_en(point: dict) -> list[str]:
-    names = [_text(point.get("title", ""))]
-    for heading, t in _paragraphs(point.get("desc", "")):
-        if heading and not t.startswith("[") and ":" not in t[-1:] and t not in _SKILL_KIND_EN \
-                and not t.startswith(("Toughness", "Energy")):
-            names.append(t)
-    return _uniq(names)
-
-
-def _skill_names_ja(point: dict) -> list[str]:
-    heads = [t for heading, t in _paragraphs(point.get("desc", ""))
-             if heading and not t.startswith(("[", "削靭", "EP")) and "：" not in t]
-    return _uniq(heads) or [_text(point.get("title", ""))]
-
-
-def _terms_en(t: str) -> list[str]:
-    return _uniq(x.strip(" .,") for x in re.findall(r'"([^"]+)"', t))
-
-
-def _terms_ja(t: str) -> list[str]:
-    return _uniq(re.findall(r"「([^」]+)」", t))
-
-
-def _pairs_for(char_dir: Path) -> dict[str, str]:
-    en, ja = _latest(char_dir, "en-us"), _latest(char_dir, "ja-jp")
-    if en is None or ja is None:
-        return {}
-    pairs: dict[str, str] = {}
-
-    def add(e: str, j: str) -> None:
-        if e and j:
-            pairs.setdefault(e, j)
-
-    def add_terms(e_desc: str, j_desc: str) -> None:
-        te, tj = _terms_en(_text(e_desc)), _terms_ja(_text(j_desc))
-        if te and len(te) == len(tj):
-            for a, b in zip(te, tj):
-                add(a, b)
-
-    te, tj = _component(en, "trace"), _component(ja, "trace")
-    if te and tj:
-        for key, pe in te.get("points", {}).items():
-            pj = tj["points"].get(key)
-            if not key or key == "undefined" or pj is None:
+    for table in static_data.NAME_FILES:
+        english = en.get(table, {})
+        field = "skill" if table == "light_cone_ranks" else "name"
+        for key, japanese in jp.get(table, {}).items():
+            other = english.get(key)
+            if other is None:
                 continue
-            ne, nj = _skill_names_en(pe), [n for n in _skill_names_ja(pj) if n]
-            if not ne or not nj:
-                continue  # タイトルも説明も空の点（データの欠け）
-            if len(ne) == len(nj):
-                for a, b in zip(ne, nj):
-                    add(a, b)
-            else:
-                add(ne[0], nj[0])
-            add_terms(pe.get("desc", ""), pj.get("desc", ""))
+            name = _text(other.get(field, ""))
+            if name != "{NICKNAME}":
+                _add_pair(titles, name, _text(japanese.get(field, "")))
+            if table in _EFFECT_FILES:
+                for state_en, state_jp in _description_pairs(other.get("desc") or "",
+                                                            japanese.get("desc") or ""):
+                    _add_pair(effects, state_en, state_jp)
 
-    ee, ej = _component(en, "summaryList"), _component(ja, "summaryList")
-    if ee and ej:
-        for a, b in zip(ee.get("list", []), ej.get("list", [])):
-            add(_text(a.get("name", "")), _text(b.get("name", "")))
-            add_terms(a.get("desc", ""), b.get("desc", ""))
-    return pairs
-
-
-@lru_cache(maxsize=1)
-def display_names() -> dict:
-    """{"characters": {キット名: 日本語名}, "terms": {英語名: 日本語名}}"""
-    characters, terms = {}, {**COMMON_TERMS, **KIT_TERMS}
-    if CHAR_DIR.exists():
-        for d in sorted(p for p in CHAR_DIR.iterdir() if p.is_dir()):
-            ja = _latest(d, "ja-jp")
-            if ja is None:
-                continue
-            page = json.loads(ja.read_text(encoding="utf-8"))["data"]["page"]
-            en = _latest(d, "en-us")
-            en_name = json.loads(en.read_text(encoding="utf-8"))["data"]["page"]["name"].strip() if en else ""
-            key = "".join(w[:1].upper() + w[1:] for w in d.name.split("_"))  # mortenax_blade -> MortenaxBlade
-            characters[key] = page["name"].strip()
-            if en_name:
-                terms.setdefault(en_name, page["name"].strip())
-            for e, j in _pairs_for(d).items():
-                terms.setdefault(e, j)
+    terms = _unique_pairs(effects)
+    # 名前専用の項目を、説明文から取り出した状態名より優先する。
+    for key in titles:
+        terms.pop(key, None)
+    terms.update(_unique_pairs(titles))
+    terms.update(COMMON_TERMS)
+    terms.update(KIT_TERMS)
     return {"characters": characters, "terms": terms}
 
 

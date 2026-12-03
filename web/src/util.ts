@@ -107,7 +107,7 @@ export function fmtChange(before: number | null | undefined, after: number | nul
   return b === a ? a : `${b}→${a}`;
 }
 
-// ---- 固有名詞の日本語名（サーバの /api/names。HoYoWiki の英語版・日本語版から自動で作る） ----
+// ---- 固有名詞の日本語名（サーバの /api/names が StarRailRes から引く） ----
 
 export interface DisplayNames { characters: Record<string, string>; terms: Record<string, string> }
 let NAMES: DisplayNames = { characters: {}, terms: {} };

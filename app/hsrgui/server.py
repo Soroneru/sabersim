@@ -61,7 +61,7 @@ def meta() -> dict:
 
 @app.get("/api/names")
 def display_names() -> dict:
-    """画面に出す日本語名。HoYoWiki の英語版・日本語版データの突き合わせで作る（names.py）。"""
+    """画面に出す日本語名を StarRailRes から引く。"""
     return names.display_names()
 
 

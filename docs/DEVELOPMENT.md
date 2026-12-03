@@ -14,7 +14,7 @@ Push-Location sabersim
 Pop-Location
 ```
 
-装備・Enka の一部テストには公開用ソースに含まれない取り込みデータが必要です。対象ファイルがない場合は理由を表示してスキップします。HoYoWiki の公式原文を使う日本語名の照合テストも、原文がない場合はスキップします。`regression.py` で変更前後を比較する場合は、変更前に `python regression.py baseline.pkl save` で基準を作り、変更後に `python regression.py baseline.pkl compare` を実行します。どちらも `sabersim/` で実行します。
+装備・Enka の一部テストには公開用ソースに含まれない取り込みデータが必要です。対象ファイルがない場合は理由を表示してスキップします。日本語名のテストは StarRailRes の抜粋を使い、オフラインで実行できます。`regression.py` で変更前後を比較する場合は、変更前に `python regression.py baseline.pkl save` で基準を作り、変更後に `python regression.py baseline.pkl compare` を実行します。どちらも `sabersim/` で実行します。
 
 ## GUI の開発と再ビルド
 
