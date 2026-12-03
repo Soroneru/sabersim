@@ -35,6 +35,6 @@ analysis = Analysis(
     hiddenimports=hiddenimports,
 )
 pyz = PYZ(analysis.pure)
-exe = EXE(pyz, analysis.scripts, [], exclude_binaries=True, name="sabersimGUI",
+exe = EXE(pyz, analysis.scripts, [], exclude_binaries=True, name="sabersim",
           console=True, upx=False)
-collect = COLLECT(exe, analysis.binaries, analysis.datas, name="sabersimGUI", upx=False)
+collect = COLLECT(exe, analysis.binaries, analysis.datas, name="sabersim", upx=False)

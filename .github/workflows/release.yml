@@ -41,7 +41,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $archives = @(Get-ChildItem -LiteralPath dist -Filter 'sabersimGUI-v*-windows.zip' -File)
+          $archives = @(Get-ChildItem -LiteralPath dist -Filter 'sabersim-v*-windows.zip' -File)
           if ($archives.Count -ne 1) {
             throw 'dist に配布用 ZIP が1個あることを確認してください。'
           }

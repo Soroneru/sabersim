@@ -43,7 +43,7 @@ def api_handler(calls=None):
         if calls is not None:
             calls.append(str(request.url))
         assert request.headers["user-agent"] == (
-            f"sabersimGUI/{__version__} (+https://github.com/Soroneru/sabersimGUI)"
+            f"sabersim/{__version__} (+https://github.com/Soroneru/sabersim)"
         )
         url = str(request.url)
         if "enka.network" in url:

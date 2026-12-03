@@ -24,7 +24,7 @@ import httpx
 
 from . import __version__
 
-USER_AGENT = f"sabersimGUI/{__version__} (+https://github.com/Soroneru/sabersimGUI)"
+USER_AGENT = f"sabersim/{__version__} (+https://github.com/Soroneru/sabersim)"
 TIMEOUT = 10.0
 DEFAULT_TTL = 60.0
 MIN_INTERVAL = 1.0        # 同じホストへの最短間隔（秒）

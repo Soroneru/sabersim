@@ -1,7 +1,7 @@
 r"""
 HoYoWiki（公式）から崩壊スターレイルの全キャラの原文を取得して保存する。
 
-使い方（sabersimGUI フォルダで）:
+使い方（リポジトリのルートで）:
     .venv\Scripts\python tools\fetch_hoyowiki.py            全キャラを取得
     .venv\Scripts\python tools\fetch_hoyowiki.py --list     一覧だけ表示（保存しない）
     .venv\Scripts\python tools\fetch_hoyowiki.py --only 5217 3767   指定IDだけ取得

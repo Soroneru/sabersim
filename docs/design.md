@@ -317,7 +317,7 @@ fetch(uid, source) ──► MihomoAdapter ─┐
 
 - `MihomoAdapter`: `GET https://api.mihomo.me/sr_info_parsed/{uid}?lang=jp`。`characters[]` から `attributes` + `additions` を合算して最終ステータスとし、`relics[].main_affix / sub_affix[]`、`light_cone`、`relic_sets`、`skill_trees`、`rank` を対応づける。
 - `EnkaAdapter`: `GET https://enka.network/api/hsr/uid/{uid}`。`detailInfo.avatarDetailList[]` の ID（`avatarId`, `equipment.tid`, `relicList[].tid / mainAffixId / subAffixList`, `skillTreeList`）を、静的データ（StarRailRes 等から生成した `data/static/`）で解決し、ステータスを再計算する。`_flat.props` がある場合はそれを優先して使う。`ttl` 秒間はキャッシュから返す。
-- 共通: `User-Agent: sabersimGUI/<version> (+https://github.com/Soroneru/sabersimGUI)`、タイムアウト10秒、同一UIDは60秒に1回まで、429/5xx は指数バックオフで最大2回再試行。エラーは `ImportError(code, message_ja)` に変換（400: UID形式不正、404: プレイヤー不在、424: ゲーム側メンテ、429: レート制限、5xx: API障害）。
+- 共通: `User-Agent: sabersim/<version> (+https://github.com/Soroneru/sabersim)`、タイムアウト10秒、同一UIDは60秒に1回まで、429/5xx は指数バックオフで最大2回再試行。エラーは `ImportError(code, message_ja)` に変換（400: UID形式不正、404: プレイヤー不在、424: ゲーム側メンテ、429: レート制限、5xx: API障害）。
 - 生レスポンスも `user_data/cache/{source}/{uid}.json` に保存し、アダプタの回帰テスト用フィクスチャにできるようにする。
 - スキーマは T2-01（2026-11-28）に実レスポンスを取得して確定した（§5.3）。実装は `app/hsrgui/fetch.py`（共通処理）・`adapters.py`（変換）・`profiles.py`（保存）。
 - 実装上の決定: 正規化モデルは新しく作らず、sabersim の `enka_import.py` の取り込み形式（schema_version 2）に両アダプタとも揃えた。これで `enka_party.build_character_from_record` がそのままキャラを組める。Enka の変換は `enka_import.convert` を呼ぶだけ。キャラ名・属性・運命・最大EP・基礎値は StarRailRes（`user_data/cache/starrailres/`、7日で更新）から引く。

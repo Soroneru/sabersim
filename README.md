@@ -1,4 +1,4 @@
-# HSR 最速撃破シミュレーター（sabersimGUI）
+# HSR 最速撃破シミュレーター（sabersim）
 
 『崩壊：スターレイル』の戦闘をシミュレーションし、少ない行動値（AV）で敵を全滅させる手順をビームサーチで探すツールです。
 パーティと敵編成を設定し、行動順やダメージの内訳をタイムラインで確認できます。
@@ -8,9 +8,9 @@ UID で自分のキャラクターと装備を取り込み、編成や探索結�
 
 ## ダウンロードと起動
 
-Windows 用の実行ファイルは、公開後に [Releases](https://github.com/Soroneru/sabersimGUI/releases) からダウンロードできます。ZIP を展開し、フォルダ内の `sabersimGUI.exe` を起動します。Windows SmartScreen の警告が出たときは「詳細情報」→「実行」で起動できます。
+Windows 用の実行ファイルは、公開後に [Releases](https://github.com/Soroneru/sabersim/releases) からダウンロードできます。ZIP を展開し、フォルダ内の `sabersim.exe` を起動します。Windows SmartScreen の警告が出たときは「詳細情報」→「実行」で起動できます。
 
-ブラウザで `http://127.0.0.1:8765/` が開きます。終了するには「sabersimGUI（閉じると終了）」のコンソールを閉じます。設定と探索結果は `%LOCALAPPDATA%\sabersimGUI` に保存されます。
+ブラウザで `http://127.0.0.1:8765/` が開きます。終了するには「sabersim（閉じると終了）」のコンソールを閉じます。設定と探索結果は `%LOCALAPPDATA%\sabersim` に保存されます。
 
 ソースコードから起動する場合は、次の手順を使います。
 
@@ -58,7 +58,7 @@ Windows 用の実行ファイルは、公開後に [Releases](https://github.com
 
 ## 不具合報告
 
-[GitHub Issues](https://github.com/Soroneru/sabersimGUI/issues) に、使用したバージョン、再現手順、期待した結果、実際の結果を書いてください。**UID は貼らないでください。**
+[GitHub Issues](https://github.com/Soroneru/sabersim/issues) に、使用したバージョン、再現手順、期待した結果、実際の結果を書いてください。**UID は貼らないでください。**
 
 開発環境のセットアップやテスト手順は [開発ガイド](docs/DEVELOPMENT.md) を参照してください。
 

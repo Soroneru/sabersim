@@ -11,7 +11,7 @@ def main() -> None:
     if getattr(sys, "frozen", False):
         from ctypes import windll
 
-        windll.kernel32.SetConsoleTitleW("sabersimGUI（閉じると終了）")
+        windll.kernel32.SetConsoleTitleW("sabersim（閉じると終了）")
 
     parser = argparse.ArgumentParser(description="HSR 最速撃破シミュレーター（ローカルサーバ）")
     parser.add_argument("--port", type=int, default=8765)

@@ -8,7 +8,7 @@ APP_DIR = Path(__file__).resolve().parent.parent
 if getattr(sys, "frozen", False):
     ROOT_DIR = Path(sys._MEIPASS)
     local_app_data = Path(os.environ.get("LOCALAPPDATA") or Path.home() / "AppData" / "Local")
-    default_user_data = local_app_data / "sabersimGUI"
+    default_user_data = local_app_data / "sabersim"
 else:
     ROOT_DIR = APP_DIR.parent
     default_user_data = ROOT_DIR / "user_data"
