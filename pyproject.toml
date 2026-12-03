@@ -1,6 +1,6 @@
 [project]
 name = "sabersim"
-version = "0.1.0"
+version = "0.1.1"
 description = "崩壊：スターレイルの戦闘をシミュレーションし、少ない行動値での撃破手順を探索する GUI"
 readme = "README.md"
 requires-python = ">=3.12"
