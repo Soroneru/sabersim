@@ -1,0 +1,55 @@
+name: Windows 配布版の作成
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: ${{ !github.event.deleted }}
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Web フロントエンドをビルド
+        working-directory: web
+        run: npm ci && npm run build
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: ビルド用の仮想環境を作成
+        run: python -m venv .venv
+
+      - name: Windows 配布用 ZIP と SHA-256 を作成
+        shell: cmd
+        run: call packaging\build.bat
+
+      - name: 下書きのリリースに配布ファイルを添付
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $archives = @(Get-ChildItem -LiteralPath dist -Filter 'sabersimGUI-v*-windows.zip' -File)
+          if ($archives.Count -ne 1) {
+            throw 'dist に配布用 ZIP が1個あることを確認してください。'
+          }
+
+          $archive = $archives[0].FullName
+          $checksum = "$archive.sha256"
+          if (-not (Test-Path -LiteralPath $checksum -PathType Leaf)) {
+            throw '配布用 ZIP の SHA-256 ファイルがありません。'
+          }
+
+          gh release create "$env:GITHUB_REF_NAME" "$archive" "$checksum" --draft --verify-tag --title "$env:GITHUB_REF_NAME" --repo "$env:GITHUB_REPOSITORY"
