@@ -1,6 +1,6 @@
 # テスト用フィクスチャ
 
-`enka.json`、`mihomo_parsed.json`、`mihomo_raw.json` の UID はテスト用の値です。ニックネーム、署名、フレンド数も伏せています。
+`enka.json`、`mihomo_parsed.json`、`mihomo_raw.json` の UID はテスト用の値です。
 
 `starrailres_subset.json` は、テストに必要なキャラクター・装備の参照データを抜粋したものです。
 
