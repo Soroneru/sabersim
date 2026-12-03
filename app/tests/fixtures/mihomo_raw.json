@@ -1,0 +1,2028 @@
+{
+ "detailInfo": {
+  "uid": 100000000,
+  "level": 70,
+  "gender": 2,
+  "headIcon": 0,
+  "nickname": "テストプレイヤー",
+  "platform": "PC",
+  "signature": "",
+  "recordInfo": {
+   "bookCount": 225,
+   "musicCount": 56,
+   "relicCount": 2385,
+   "avatarCount": 95,
+   "challengeInfo": {},
+   "equipmentCount": 140,
+   "achievementCount": 872,
+   "maxRogueChallengeScore": 9
+  },
+  "worldLevel": 6,
+  "friendCount": 0,
+  "personalCardId": 0,
+  "isDisplayAvatar": true,
+  "assistAvatarList": [
+   {
+    "rank": 6,
+    "level": 80,
+    "avatarId": 1014,
+    "equipment": {
+     "tid": 23045,
+     "rank": 1,
+     "level": 80,
+     "promotion": 6
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61101,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 3
+       },
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 5
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 61102,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 1
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 5
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 10
+       }
+      ]
+     },
+     {
+      "tid": 61103,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 4,
+        "step": 3,
+        "affixId": 5
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 6
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 10
+       }
+      ]
+     },
+     {
+      "tid": 61104,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 63285,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 8,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 5
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 63286,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 4,
+        "step": 2,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 9
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 12
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "skillTreeList": [
+     {
+      "level": 6,
+      "pointId": 1014001
+     },
+     {
+      "level": 10,
+      "pointId": 1014002
+     },
+     {
+      "level": 10,
+      "pointId": 1014003
+     },
+     {
+      "level": 10,
+      "pointId": 1014004
+     },
+     {
+      "level": 1,
+      "pointId": 1014007
+     },
+     {
+      "level": 1,
+      "pointId": 1014101
+     },
+     {
+      "level": 1,
+      "pointId": 1014102
+     },
+     {
+      "level": 1,
+      "pointId": 1014103
+     },
+     {
+      "level": 1,
+      "pointId": 1014201
+     },
+     {
+      "level": 1,
+      "pointId": 1014202
+     },
+     {
+      "level": 1,
+      "pointId": 1014203
+     },
+     {
+      "level": 1,
+      "pointId": 1014204
+     },
+     {
+      "level": 1,
+      "pointId": 1014205
+     },
+     {
+      "level": 1,
+      "pointId": 1014206
+     },
+     {
+      "level": 1,
+      "pointId": 1014207
+     },
+     {
+      "level": 1,
+      "pointId": 1014208
+     },
+     {
+      "level": 1,
+      "pointId": 1014209
+     },
+     {
+      "level": 1,
+      "pointId": 1014210
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "rank": 2,
+    "level": 80,
+    "avatarId": 1507,
+    "equipment": {
+     "tid": 21015,
+     "rank": 5,
+     "level": 30,
+     "promotion": 1
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61321,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 6
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 7
+       },
+       {
+        "cnt": 3,
+        "step": 6,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 61322,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61323,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 2
+       },
+       {
+        "cnt": 4,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61324,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 3
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 6
+       },
+       {
+        "cnt": 2,
+        "affixId": 8
+       }
+      ]
+     },
+     {
+      "tid": 63085,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 6
+       },
+       {
+        "cnt": 4,
+        "step": 1,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 10
+       }
+      ]
+     },
+     {
+      "tid": 63086,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 1,
+        "affixId": 7
+       },
+       {
+        "cnt": 3,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 11
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "skillTreeList": [
+     {
+      "level": 1,
+      "pointId": 1507001
+     },
+     {
+      "level": 10,
+      "pointId": 1507002
+     },
+     {
+      "level": 10,
+      "pointId": 1507003
+     },
+     {
+      "level": 10,
+      "pointId": 1507004
+     },
+     {
+      "level": 1,
+      "pointId": 1507007
+     },
+     {
+      "level": 1,
+      "pointId": 1507101
+     },
+     {
+      "level": 1,
+      "pointId": 1507102
+     },
+     {
+      "level": 1,
+      "pointId": 1507103
+     },
+     {
+      "level": 1,
+      "pointId": 1507201
+     },
+     {
+      "level": 1,
+      "pointId": 1507202
+     },
+     {
+      "level": 1,
+      "pointId": 1507203
+     },
+     {
+      "level": 1,
+      "pointId": 1507204
+     },
+     {
+      "level": 1,
+      "pointId": 1507205
+     },
+     {
+      "level": 1,
+      "pointId": 1507206
+     },
+     {
+      "level": 1,
+      "pointId": 1507207
+     },
+     {
+      "level": 1,
+      "pointId": 1507208
+     },
+     {
+      "level": 1,
+      "pointId": 1507209
+     },
+     {
+      "level": 1,
+      "pointId": 1507210
+     }
+    ]
+   },
+   {
+    "pos": 2,
+    "rank": 1,
+    "level": 80,
+    "avatarId": 1403,
+    "equipment": {
+     "tid": 21018,
+     "rank": 5,
+     "level": 80,
+     "promotion": 6
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61101,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 2
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 8
+       }
+      ]
+     },
+     {
+      "tid": 61102,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 3
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 61103,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 2
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61104,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 2
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 6
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 63085,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 10,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 1,
+        "affixId": 2
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 1,
+        "affixId": 5
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 7
+       }
+      ]
+     },
+     {
+      "tid": 63086,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "affixId": 1
+       },
+       {
+        "cnt": 1,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 7
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 11
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "skillTreeList": [
+     {
+      "level": 6,
+      "pointId": 1403001
+     },
+     {
+      "level": 10,
+      "pointId": 1403002
+     },
+     {
+      "level": 10,
+      "pointId": 1403003
+     },
+     {
+      "level": 10,
+      "pointId": 1403004
+     },
+     {
+      "level": 1,
+      "pointId": 1403007
+     },
+     {
+      "level": 1,
+      "pointId": 1403101
+     },
+     {
+      "level": 1,
+      "pointId": 1403102
+     },
+     {
+      "level": 1,
+      "pointId": 1403103
+     },
+     {
+      "level": 1,
+      "pointId": 1403201
+     },
+     {
+      "level": 1,
+      "pointId": 1403202
+     },
+     {
+      "level": 1,
+      "pointId": 1403203
+     },
+     {
+      "level": 1,
+      "pointId": 1403204
+     },
+     {
+      "level": 1,
+      "pointId": 1403205
+     },
+     {
+      "level": 1,
+      "pointId": 1403206
+     },
+     {
+      "level": 1,
+      "pointId": 1403207
+     },
+     {
+      "level": 1,
+      "pointId": 1403208
+     },
+     {
+      "level": 1,
+      "pointId": 1403209
+     },
+     {
+      "level": 1,
+      "pointId": 1403210
+     }
+    ]
+   }
+  ],
+  "avatarDetailList": [
+   {
+    "rank": 1,
+    "level": 80,
+    "avatarId": 1217,
+    "equipment": {
+     "tid": 21021,
+     "rank": 5,
+     "level": 80,
+     "promotion": 6
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61101,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61102,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 1
+       },
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "affixId": 7
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 61103,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 6,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 4
+       },
+       {
+        "cnt": 5,
+        "step": 6,
+        "affixId": 5
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 6
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61104,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 1
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 3
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 10
+       }
+      ]
+     },
+     {
+      "tid": 63175,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 1
+       },
+       {
+        "cnt": 4,
+        "step": 5,
+        "affixId": 5
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 63176,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 2
+       },
+       {
+        "cnt": 4,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "enhancedId": 1,
+    "skillTreeList": [
+     {
+      "level": 1,
+      "pointId": 11217001
+     },
+     {
+      "level": 7,
+      "pointId": 11217002
+     },
+     {
+      "level": 10,
+      "pointId": 11217003
+     },
+     {
+      "level": 10,
+      "pointId": 11217004
+     },
+     {
+      "level": 1,
+      "pointId": 11217007
+     },
+     {
+      "level": 1,
+      "pointId": 11217101
+     },
+     {
+      "level": 1,
+      "pointId": 11217102
+     },
+     {
+      "level": 1,
+      "pointId": 11217103
+     },
+     {
+      "level": 1,
+      "pointId": 11217201
+     },
+     {
+      "level": 1,
+      "pointId": 11217202
+     },
+     {
+      "level": 1,
+      "pointId": 11217203
+     },
+     {
+      "level": 1,
+      "pointId": 11217204
+     },
+     {
+      "level": 1,
+      "pointId": 11217205
+     },
+     {
+      "level": 1,
+      "pointId": 11217206
+     },
+     {
+      "level": 1,
+      "pointId": 11217207
+     },
+     {
+      "level": 1,
+      "pointId": 11217208
+     },
+     {
+      "level": 1,
+      "pointId": 11217209
+     },
+     {
+      "level": 1,
+      "pointId": 11217210
+     }
+    ]
+   },
+   {
+    "pos": 1,
+    "rank": 1,
+    "level": 80,
+    "avatarId": 1502,
+    "equipment": {
+     "tid": 23054,
+     "rank": 1,
+     "level": 80,
+     "promotion": 6
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61301,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 7
+       },
+       {
+        "cnt": 5,
+        "step": 4,
+        "affixId": 8
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 61302,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 7
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 9
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61303,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 1
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 7
+       },
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 9
+       },
+       {
+        "cnt": 1,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61304,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 3
+       },
+       {
+        "cnt": 4,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 63085,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "affixId": 7
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 11
+       },
+       {
+        "cnt": 5,
+        "step": 6,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 63086,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "affixId": 6
+       },
+       {
+        "cnt": 3,
+        "step": 1,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "skillTreeList": [
+     {
+      "level": 6,
+      "pointId": 1502001
+     },
+     {
+      "level": 10,
+      "pointId": 1502002
+     },
+     {
+      "level": 10,
+      "pointId": 1502003
+     },
+     {
+      "level": 10,
+      "pointId": 1502004
+     },
+     {
+      "level": 1,
+      "pointId": 1502007
+     },
+     {
+      "level": 1,
+      "pointId": 1502101
+     },
+     {
+      "level": 1,
+      "pointId": 1502102
+     },
+     {
+      "level": 1,
+      "pointId": 1502103
+     },
+     {
+      "level": 1,
+      "pointId": 1502201
+     },
+     {
+      "level": 1,
+      "pointId": 1502202
+     },
+     {
+      "level": 1,
+      "pointId": 1502203
+     },
+     {
+      "level": 1,
+      "pointId": 1502204
+     },
+     {
+      "level": 1,
+      "pointId": 1502205
+     },
+     {
+      "level": 1,
+      "pointId": 1502206
+     },
+     {
+      "level": 1,
+      "pointId": 1502207
+     },
+     {
+      "level": 1,
+      "pointId": 1502208
+     },
+     {
+      "level": 1,
+      "pointId": 1502209
+     },
+     {
+      "level": 1,
+      "pointId": 1502210
+     },
+     {
+      "level": 10,
+      "pointId": 1502420
+     }
+    ]
+   },
+   {
+    "pos": 2,
+    "rank": 1,
+    "level": 80,
+    "avatarId": 1306,
+    "equipment": {
+     "tid": 23003,
+     "rank": 2,
+     "level": 80,
+     "promotion": 6
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61211,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61212,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 1
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 10
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61213,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 5,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 6
+       },
+       {
+        "cnt": 3,
+        "affixId": 7
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 10
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61214,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 6
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 10
+       },
+       {
+        "cnt": 4,
+        "step": 4,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 63105,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 1
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 2
+       },
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 10
+       },
+       {
+        "cnt": 1,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 63106,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 3,
+        "step": 5,
+        "affixId": 1
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 12
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "enhancedId": 1,
+    "skillTreeList": [
+     {
+      "level": 2,
+      "pointId": 11306001
+     },
+     {
+      "level": 10,
+      "pointId": 11306002
+     },
+     {
+      "level": 10,
+      "pointId": 11306003
+     },
+     {
+      "level": 10,
+      "pointId": 11306004
+     },
+     {
+      "level": 1,
+      "pointId": 11306007
+     },
+     {
+      "level": 1,
+      "pointId": 11306101
+     },
+     {
+      "level": 1,
+      "pointId": 11306102
+     },
+     {
+      "level": 1,
+      "pointId": 11306103
+     },
+     {
+      "level": 1,
+      "pointId": 11306201
+     },
+     {
+      "level": 1,
+      "pointId": 11306202
+     },
+     {
+      "level": 1,
+      "pointId": 11306203
+     },
+     {
+      "level": 1,
+      "pointId": 11306204
+     },
+     {
+      "level": 1,
+      "pointId": 11306205
+     },
+     {
+      "level": 1,
+      "pointId": 11306206
+     },
+     {
+      "level": 1,
+      "pointId": 11306207
+     },
+     {
+      "level": 1,
+      "pointId": 11306208
+     },
+     {
+      "level": 1,
+      "pointId": 11306209
+     },
+     {
+      "level": 1,
+      "pointId": 11306210
+     }
+    ]
+   },
+   {
+    "pos": 3,
+    "rank": 1,
+    "level": 80,
+    "avatarId": 1313,
+    "equipment": {
+     "tid": 23034,
+     "rank": 1,
+     "level": 80,
+     "promotion": 6
+    },
+    "promotion": 6,
+    "relicList": [
+     {
+      "tid": 61211,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61212,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 10
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 11
+       },
+       {
+        "cnt": 4,
+        "step": 2,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61213,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 5,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 2
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 3
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 8
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61214,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 4,
+        "step": 3,
+        "affixId": 1
+       },
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 8
+       },
+       {
+        "cnt": 1,
+        "affixId": 11
+       },
+       {
+        "cnt": 1,
+        "step": 1,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 63195,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 1
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 9
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 63176,
+      "type": 6,
+      "level": 15,
+      "mainAffixId": 2,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 1
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 2
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "affixId": 11
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "skillTreeList": [
+     {
+      "level": 2,
+      "pointId": 1313001
+     },
+     {
+      "level": 10,
+      "pointId": 1313002
+     },
+     {
+      "level": 10,
+      "pointId": 1313003
+     },
+     {
+      "level": 10,
+      "pointId": 1313004
+     },
+     {
+      "level": 1,
+      "pointId": 1313007
+     },
+     {
+      "level": 1,
+      "pointId": 1313101
+     },
+     {
+      "level": 1,
+      "pointId": 1313102
+     },
+     {
+      "level": 1,
+      "pointId": 1313103
+     },
+     {
+      "level": 1,
+      "pointId": 1313201
+     },
+     {
+      "level": 1,
+      "pointId": 1313202
+     },
+     {
+      "level": 1,
+      "pointId": 1313203
+     },
+     {
+      "level": 1,
+      "pointId": 1313204
+     },
+     {
+      "level": 1,
+      "pointId": 1313205
+     },
+     {
+      "level": 1,
+      "pointId": 1313206
+     },
+     {
+      "level": 1,
+      "pointId": 1313207
+     },
+     {
+      "level": 1,
+      "pointId": 1313208
+     },
+     {
+      "level": 1,
+      "pointId": 1313209
+     },
+     {
+      "level": 1,
+      "pointId": 1313210
+     }
+    ]
+   },
+   {
+    "pos": 4,
+    "rank": 1,
+    "level": 1,
+    "avatarId": 1407,
+    "equipment": {},
+    "relicList": [
+     {
+      "tid": 61221,
+      "type": 1,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 4,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 8
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 61242,
+      "type": 2,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 1
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 9
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 12
+       }
+      ]
+     },
+     {
+      "tid": 61243,
+      "type": 3,
+      "level": 15,
+      "mainAffixId": 5,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 4
+       },
+       {
+        "cnt": 1,
+        "step": 2,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 10
+       },
+       {
+        "cnt": 3,
+        "step": 2,
+        "affixId": 11
+       }
+      ]
+     },
+     {
+      "tid": 61304,
+      "type": 4,
+      "level": 15,
+      "mainAffixId": 4,
+      "subAffixList": [
+       {
+        "cnt": 1,
+        "affixId": 3
+       },
+       {
+        "cnt": 3,
+        "step": 3,
+        "affixId": 4
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 5
+       },
+       {
+        "cnt": 2,
+        "step": 2,
+        "affixId": 9
+       }
+      ]
+     },
+     {
+      "tid": 63185,
+      "type": 5,
+      "level": 15,
+      "mainAffixId": 1,
+      "subAffixList": [
+       {
+        "cnt": 2,
+        "affixId": 1
+       },
+       {
+        "cnt": 3,
+        "step": 4,
+        "affixId": 7
+       },
+       {
+        "cnt": 2,
+        "affixId": 8
+       },
+       {
+        "cnt": 2,
+        "step": 1,
+        "affixId": 9
+       }
+      ]
+     }
+    ],
+    "avatarType": 3,
+    "skillTreeList": [
+     {
+      "level": 1,
+      "pointId": 1407001
+     },
+     {
+      "level": 1,
+      "pointId": 1407002
+     },
+     {
+      "level": 1,
+      "pointId": 1407003
+     },
+     {
+      "level": 1,
+      "pointId": 1407004
+     },
+     {
+      "level": 1,
+      "pointId": 1407007
+     },
+     {
+      "level": 1,
+      "pointId": 1407301
+     },
+     {
+      "level": 1,
+      "pointId": 1407302
+     }
+    ]
+   }
+  ],
+  "privacySettingInfo": {
+   "displayDiary": true,
+   "displayRecord": true,
+   "displayCollection": true,
+   "displayRecordTeam": true,
+   "displayOnlineStatus": true
+  }
+ },
+ "developmentInfo": [
+  {
+   "type": "DEVELOPMENT_MEMORY_CHALLENGE",
+   "param6": {
+    "challengeId": 5513
+   },
+   "timestamp": "1793656613"
+  },
+  {
+   "type": "DEVELOPMENT_GRID_FIGHT_DIVISION",
+   "param10": {
+    "divisionId": 20601
+   },
+   "timestamp": "1794727421"
+  },
+  {
+   "type": "DEVELOPMENT_GRID_FIGHT_GAMEPLAY",
+   "param11": {
+    "contentId": 20501
+   },
+   "timestamp": "1794727421"
+  },
+  {
+   "type": "DEVELOPMENT_UNLOCK_AVATAR",
+   "param7": 1511,
+   "timestamp": "1794727946"
+  }
+ ]
+}

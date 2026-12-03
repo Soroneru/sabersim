@@ -1,0 +1,65 @@
+{
+  "_comment": [
+    "Enka.Network / ゲーム内部の ID と、このシミュレータの実装の対応表。",
+    "enka_party.py が読み、表に無い ID は「未実装」として扱う（推測で埋めない）。",
+    "characters: avatarId -> characters パッケージのファクトリ名",
+    "relic_sets: setID -> gear の定数名と、その定数が前提とする部位数",
+    "light_cones: tid -> gear の定数名またはファクトリ名（ファクトリなら重畳を渡す）",
+    "elements / paths: ゲーム内部の属性名・運命名 -> コードで使う識別子",
+    "対応は Mar-7th/StarRailRes（index_new/jp）の名前とコード側の名前の一致で確認した。",
+    "1507 → mortenax_blade はユーザー確認済み。"
+  ],
+
+  "characters": {
+    "1014": "saber",
+    "1507": "mortenax_blade",
+    "1509": "gilgamesh",
+    "1512": "robin_summeretto",
+    "1403": "tribbie",
+    "1217": "huohuo",
+    "8007": "trailblazer_remembrance",
+    "8008": "trailblazer_remembrance"
+  },
+
+  "relic_sets": {
+    "110": { "gear": "HAWK_4PC", "pieces": 4 },
+    "122": { "gear": "SCHOLAR_4PC", "pieces": 4 },
+    "126": { "gear": "CAPTAIN_4PC", "pieces": 4 },
+    "132": { "gear": "ARTISAN_4PC", "pieces": 4 },
+    "306": { "gear": "SALSOTTO", "pieces": 2 },
+    "308": { "gear": "SPRIGHTLY_VONWACQ", "pieces": 2 },
+    "311": { "gear": "GLAMOTH", "pieces": 2 },
+    "317": { "gear": "LUSHAKA", "pieces": 2 },
+    "318": { "gear": "VONWACQ_ART", "pieces": 2 },
+    "328": { "gear": "SPACE_LIFE_INSTITUTE", "pieces": 2 }
+  },
+
+  "light_cones": {
+    "23045": "UNREWARDED_CORONATION",
+    "21015": "resolution_shines_as_pearls_of_sweat",
+    "21018": "dance_dance_dance",
+    "21021": "quid_pro_quo"
+  },
+
+  "elements": {
+    "Wind": "wind",
+    "Fire": "fire",
+    "Ice": "ice",
+    "Thunder": "lightning",
+    "Quantum": "quantum",
+    "Imaginary": "imaginary",
+    "Physical": "physical"
+  },
+
+  "paths": {
+    "Warrior": "destruction",
+    "Rogue": "hunt",
+    "Mage": "erudition",
+    "Shaman": "harmony",
+    "Warlock": "nihility",
+    "Knight": "preservation",
+    "Priest": "abundance",
+    "Memory": "remembrance",
+    "Elation": "elation"
+  }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.smoothing_deps/
+baseline.pkl
+log/battle_log.csv
+.experiment_deps/

@@ -1,0 +1,2068 @@
+{
+ "characters": {
+  "1014": {
+   "id": "1014",
+   "name": "セイバー",
+   "tag": "saber",
+   "rarity": 5,
+   "path": "Warrior",
+   "element": "Wind",
+   "max_sp": 360
+  },
+  "1217": {
+   "id": "1217",
+   "name": "フォフォ",
+   "tag": "huohuo",
+   "rarity": 5,
+   "path": "Priest",
+   "element": "Wind",
+   "max_sp": 140
+  },
+  "1306": {
+   "id": "1306",
+   "name": "花火",
+   "tag": "sparkle",
+   "rarity": 5,
+   "path": "Shaman",
+   "element": "Quantum",
+   "max_sp": 110
+  },
+  "1313": {
+   "id": "1313",
+   "name": "サンデー",
+   "tag": "sunday",
+   "rarity": 5,
+   "path": "Shaman",
+   "element": "Imaginary",
+   "max_sp": 130
+  },
+  "1403": {
+   "id": "1403",
+   "name": "トリビー",
+   "tag": "tribbie",
+   "rarity": 5,
+   "path": "Shaman",
+   "element": "Quantum",
+   "max_sp": 120
+  },
+  "1407": {
+   "id": "1407",
+   "name": "キャストリス",
+   "tag": "castorice",
+   "rarity": 5,
+   "path": "Memory",
+   "element": "Quantum",
+   "max_sp": null
+  },
+  "1502": {
+   "id": "1502",
+   "name": "爻光",
+   "tag": "yaoguang",
+   "rarity": 5,
+   "path": "Elation",
+   "element": "Physical",
+   "max_sp": 180
+  },
+  "1507": {
+   "id": "1507",
+   "name": "千冶・刃",
+   "tag": "mortenaxblade",
+   "rarity": 5,
+   "path": "Warlock",
+   "element": "Fire",
+   "max_sp": 160
+  }
+ },
+ "character_promotions": {
+  "1014": {
+   "id": "1014",
+   "values": [
+    {
+     "hp": {
+      "base": 168.96,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 81.84,
+      "step": 4.092
+     },
+     "def": {
+      "base": 89.1,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 236.544,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 114.576,
+      "step": 4.092
+     },
+     "def": {
+      "base": 124.74,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 304.128,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 147.312,
+      "step": 4.092
+     },
+     "def": {
+      "base": 160.38,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 371.712,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 180.048,
+      "step": 4.092
+     },
+     "def": {
+      "base": 196.02,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 439.296,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 212.784,
+      "step": 4.092
+     },
+     "def": {
+      "base": 231.66,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 506.88,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 245.52,
+      "step": 4.092
+     },
+     "def": {
+      "base": 267.3,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 574.464,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 278.256,
+      "step": 4.092
+     },
+     "def": {
+      "base": 302.94,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 125,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1217": {
+   "id": "1217",
+   "values": [
+    {
+     "hp": {
+      "base": 184.8,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 81.84,
+      "step": 4.092
+     },
+     "def": {
+      "base": 69.3,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 258.72,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 114.576,
+      "step": 4.092
+     },
+     "def": {
+      "base": 97.02,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 332.64,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 147.312,
+      "step": 4.092
+     },
+     "def": {
+      "base": 124.74,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 406.56,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 180.048,
+      "step": 4.092
+     },
+     "def": {
+      "base": 152.46,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 480.48,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 212.784,
+      "step": 4.092
+     },
+     "def": {
+      "base": 180.18,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 554.4,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 245.52,
+      "step": 4.092
+     },
+     "def": {
+      "base": 207.9,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 628.32,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 278.256,
+      "step": 4.092
+     },
+     "def": {
+      "base": 235.62,
+      "step": 3.465
+     },
+     "spd": {
+      "base": 98,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1306": {
+   "id": "1306",
+   "values": [
+    {
+     "hp": {
+      "base": 190.08,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 71.28,
+      "step": 3.564
+     },
+     "def": {
+      "base": 66,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 266.112,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 99.792,
+      "step": 3.564
+     },
+     "def": {
+      "base": 92.4,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 342.144,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 128.304,
+      "step": 3.564
+     },
+     "def": {
+      "base": 118.8,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 418.176,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 156.816,
+      "step": 3.564
+     },
+     "def": {
+      "base": 145.2,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 494.208,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 185.328,
+      "step": 3.564
+     },
+     "def": {
+      "base": 171.6,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 570.24,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 213.84,
+      "step": 3.564
+     },
+     "def": {
+      "base": 198,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 646.272,
+      "step": 9.504
+     },
+     "atk": {
+      "base": 242.352,
+      "step": 3.564
+     },
+     "def": {
+      "base": 224.4,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1313": {
+   "id": "1313",
+   "values": [
+    {
+     "hp": {
+      "base": 168.96,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 87.12,
+      "step": 4.356
+     },
+     "def": {
+      "base": 72.6,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 236.544,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 121.968,
+      "step": 4.356
+     },
+     "def": {
+      "base": 101.64,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 304.128,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 156.816,
+      "step": 4.356
+     },
+     "def": {
+      "base": 130.68,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 371.712,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 191.664,
+      "step": 4.356
+     },
+     "def": {
+      "base": 159.72,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 439.296,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 226.512,
+      "step": 4.356
+     },
+     "def": {
+      "base": 188.76,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 506.88,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 261.36,
+      "step": 4.356
+     },
+     "def": {
+      "base": 217.8,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 574.464,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 296.208,
+      "step": 4.356
+     },
+     "def": {
+      "base": 246.84,
+      "step": 3.63
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1403": {
+   "id": "1403",
+   "values": [
+    {
+     "hp": {
+      "base": 142.56,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 71.28,
+      "step": 3.564
+     },
+     "def": {
+      "base": 99,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 199.584,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 99.792,
+      "step": 3.564
+     },
+     "def": {
+      "base": 138.6,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 256.608,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 128.304,
+      "step": 3.564
+     },
+     "def": {
+      "base": 178.2,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 313.632,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 156.816,
+      "step": 3.564
+     },
+     "def": {
+      "base": 217.8,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 370.656,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 185.328,
+      "step": 3.564
+     },
+     "def": {
+      "base": 257.4,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 427.68,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 213.84,
+      "step": 3.564
+     },
+     "def": {
+      "base": 297,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 484.704,
+      "step": 7.128
+     },
+     "atk": {
+      "base": 242.352,
+      "step": 3.564
+     },
+     "def": {
+      "base": 336.6,
+      "step": 4.95
+     },
+     "spd": {
+      "base": 96,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1407": {
+   "id": "1407",
+   "values": [
+    {
+     "hp": {
+      "base": 221.76,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 71.28,
+      "step": 3.564
+     },
+     "def": {
+      "base": 66,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 310.464,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 99.792,
+      "step": 3.564
+     },
+     "def": {
+      "base": 92.4,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 399.168,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 128.304,
+      "step": 3.564
+     },
+     "def": {
+      "base": 118.8,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 487.872,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 156.816,
+      "step": 3.564
+     },
+     "def": {
+      "base": 145.2,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 576.576,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 185.328,
+      "step": 3.564
+     },
+     "def": {
+      "base": 171.6,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 665.28,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 213.84,
+      "step": 3.564
+     },
+     "def": {
+      "base": 198,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 753.984,
+      "step": 11.088
+     },
+     "atk": {
+      "base": 242.352,
+      "step": 3.564
+     },
+     "def": {
+      "base": 224.4,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 95,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1502": {
+   "id": "1502",
+   "values": [
+    {
+     "hp": {
+      "base": 168.96,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 63.36,
+      "step": 3.168
+     },
+     "def": {
+      "base": 89.1,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 236.544,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 88.704,
+      "step": 3.168
+     },
+     "def": {
+      "base": 124.74,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 304.128,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 114.048,
+      "step": 3.168
+     },
+     "def": {
+      "base": 160.38,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 371.712,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 139.392,
+      "step": 3.168
+     },
+     "def": {
+      "base": 196.02,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 439.296,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 164.736,
+      "step": 3.168
+     },
+     "def": {
+      "base": 231.66,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 506.88,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 190.08,
+      "step": 3.168
+     },
+     "def": {
+      "base": 267.3,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 574.464,
+      "step": 8.448
+     },
+     "atk": {
+      "base": 215.424,
+      "step": 3.168
+     },
+     "def": {
+      "base": 302.94,
+      "step": 4.455
+     },
+     "spd": {
+      "base": 101,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  },
+  "1507": {
+   "id": "1507",
+   "values": [
+    {
+     "hp": {
+      "base": 184.8,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 73.92,
+      "step": 3.696
+     },
+     "def": {
+      "base": 66,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 258.72,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 103.488,
+      "step": 3.696
+     },
+     "def": {
+      "base": 92.4,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 332.64,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 133.056,
+      "step": 3.696
+     },
+     "def": {
+      "base": 118.8,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 406.56,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 162.624,
+      "step": 3.696
+     },
+     "def": {
+      "base": 145.2,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 480.48,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 192.192,
+      "step": 3.696
+     },
+     "def": {
+      "base": 171.6,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 554.4,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 221.76,
+      "step": 3.696
+     },
+     "def": {
+      "base": 198,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    },
+    {
+     "hp": {
+      "base": 628.32,
+      "step": 9.24
+     },
+     "atk": {
+      "base": 251.328,
+      "step": 3.696
+     },
+     "def": {
+      "base": 224.4,
+      "step": 3.3
+     },
+     "spd": {
+      "base": 107,
+      "step": 0
+     },
+     "taunt": {
+      "base": 100,
+      "step": 0
+     },
+     "crit_rate": {
+      "base": 0.05,
+      "step": 0
+     },
+     "crit_dmg": {
+      "base": 0.5,
+      "step": 0
+     }
+    }
+   ]
+  }
+ },
+ "light_cones": {
+  "21015": {
+   "id": "21015",
+   "name": "決意は汗のように輝く",
+   "rarity": 4,
+   "path": "Warlock"
+  },
+  "21018": {
+   "id": "21018",
+   "name": "ダンス！ダンス！ダンス！",
+   "rarity": 4,
+   "path": "Shaman"
+  },
+  "21021": {
+   "id": "21021",
+   "name": "等価交換",
+   "rarity": 4,
+   "path": "Priest"
+  },
+  "23003": {
+   "id": "23003",
+   "name": "だが戦争は終わらない",
+   "rarity": 5,
+   "path": "Shaman"
+  },
+  "23034": {
+   "id": "23034",
+   "name": "大地より天を目指して",
+   "rarity": 5,
+   "path": "Shaman"
+  },
+  "23045": {
+   "id": "23045",
+   "name": "報われぬ戴冠",
+   "rarity": 5,
+   "path": "Warrior"
+  },
+  "23054": {
+   "id": "23054",
+   "name": "彼女が視ると決めた時",
+   "rarity": 5,
+   "path": "Elation"
+  }
+ },
+ "relic_sets": {
+  "110": {
+   "id": "110",
+   "name": "昼夜の狭間を翔ける鷹"
+  },
+  "121": {
+   "id": "121",
+   "name": "再び苦難の道を歩む司祭"
+  },
+  "122": {
+   "id": "122",
+   "name": "知識の海に溺れる学者"
+  },
+  "124": {
+   "id": "124",
+   "name": "亡国の悲哀を詠う詩人"
+  },
+  "130": {
+   "id": "130",
+   "name": "天命に従う旅の卜者"
+  },
+  "132": {
+   "id": "132",
+   "name": "神業を探求する名匠"
+  },
+  "308": {
+   "id": "308",
+   "name": "生命のウェンワーク"
+  },
+  "310": {
+   "id": "310",
+   "name": "折れた竜骨"
+  },
+  "317": {
+   "id": "317",
+   "name": "海に沈んだルサカ"
+  },
+  "318": {
+   "id": "318",
+   "name": "奇想天外のバナダイス"
+  },
+  "319": {
+   "id": "319",
+   "name": "静謐な拾骨地"
+  },
+  "328": {
+   "id": "328",
+   "name": "宇宙生命科学研究院"
+  }
+ },
+ "relics": {
+  "61101": {
+   "id": "61101",
+   "set_id": "110",
+   "name": "空飛ぶ鷹の長嘴ヘルメット",
+   "type": "HEAD"
+  },
+  "61102": {
+   "id": "61102",
+   "set_id": "110",
+   "name": "空飛ぶ鷹の双翼指輪",
+   "type": "HAND"
+  },
+  "61103": {
+   "id": "61103",
+   "set_id": "110",
+   "name": "空飛ぶ鷹の翼装ベルト",
+   "type": "BODY"
+  },
+  "61104": {
+   "id": "61104",
+   "set_id": "110",
+   "name": "空飛ぶ鷹の羽毛バンド",
+   "type": "FOOT"
+  },
+  "61211": {
+   "id": "61211",
+   "set_id": "121",
+   "name": "司祭の音律奏でる耳飾り",
+   "type": "HEAD"
+  },
+  "61212": {
+   "id": "61212",
+   "set_id": "121",
+   "name": "司祭の招請用の手袋",
+   "type": "HAND"
+  },
+  "61213": {
+   "id": "61213",
+   "set_id": "121",
+   "name": "司祭の聖職礼服",
+   "type": "BODY"
+  },
+  "61214": {
+   "id": "61214",
+   "set_id": "121",
+   "name": "司祭の苦旅を共にするブーツ",
+   "type": "FOOT"
+  },
+  "61221": {
+   "id": "61221",
+   "set_id": "122",
+   "name": "学者の銀縁モノクル",
+   "type": "HEAD"
+  },
+  "61242": {
+   "id": "61242",
+   "set_id": "124",
+   "name": "詩人の黄金を用いた腕輪",
+   "type": "HAND"
+  },
+  "61243": {
+   "id": "61243",
+   "set_id": "124",
+   "name": "詩人の星降るドレス",
+   "type": "BODY"
+  },
+  "61301": {
+   "id": "61301",
+   "set_id": "130",
+   "name": "卜者の演算玉兆",
+   "type": "HEAD"
+  },
+  "61302": {
+   "id": "61302",
+   "set_id": "130",
+   "name": "卜者の機巧義手",
+   "type": "HAND"
+  },
+  "61303": {
+   "id": "61303",
+   "set_id": "130",
+   "name": "卜者の観天星袍",
+   "type": "BODY"
+  },
+  "61304": {
+   "id": "61304",
+   "set_id": "130",
+   "name": "卜者の飛躍雲靴",
+   "type": "FOOT"
+  },
+  "61321": {
+   "id": "61321",
+   "set_id": "132",
+   "name": "名匠の炎獣面",
+   "type": "HEAD"
+  },
+  "61322": {
+   "id": "61322",
+   "set_id": "132",
+   "name": "名匠の黒鉄籠手",
+   "type": "HAND"
+  },
+  "61323": {
+   "id": "61323",
+   "set_id": "132",
+   "name": "名匠の火除け着",
+   "type": "BODY"
+  },
+  "61324": {
+   "id": "61324",
+   "set_id": "132",
+   "name": "名匠の不縛靴",
+   "type": "FOOT"
+  },
+  "63085": {
+   "id": "63085",
+   "set_id": "308",
+   "name": "ウェンワーク誕生の島",
+   "type": "NECK"
+  },
+  "63086": {
+   "id": "63086",
+   "set_id": "308",
+   "name": "ウェンワークの島巡り海岸",
+   "type": "OBJECT"
+  },
+  "63105": {
+   "id": "63105",
+   "set_id": "310",
+   "name": "伊須磨州の沈没遺跡",
+   "type": "NECK"
+  },
+  "63106": {
+   "id": "63106",
+   "set_id": "310",
+   "name": "伊須磨州の千切れたホーサー",
+   "type": "OBJECT"
+  },
+  "63175": {
+   "id": "63175",
+   "set_id": "317",
+   "name": "ルサカの水に朽ちた蒼都",
+   "type": "NECK"
+  },
+  "63176": {
+   "id": "63176",
+   "set_id": "317",
+   "name": "ルサカの双生航路",
+   "type": "OBJECT"
+  },
+  "63185": {
+   "id": "63185",
+   "set_id": "318",
+   "name": "バナダイスの中央広場",
+   "type": "NECK"
+  },
+  "63195": {
+   "id": "63195",
+   "set_id": "319",
+   "name": "エイジリアの慰霊祭碑",
+   "type": "NECK"
+  },
+  "63285": {
+   "id": "63285",
+   "set_id": "328",
+   "name": "生命科学研究院の中枢シナプス",
+   "type": "NECK"
+  },
+  "63286": {
+   "id": "63286",
+   "set_id": "328",
+   "name": "生命科学研究院の周辺パイプライン",
+   "type": "OBJECT"
+  }
+ }
+}

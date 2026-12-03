@@ -1,0 +1,177 @@
+{
+  "_comment": [
+    "遺物のメイン/サブステータスの参照データ（5★ +15 前提）。",
+    "キーは Honkai: Star Rail の内部プロパティ名で、Enka.Network の API が返すものと同じ。",
+    "外部データを取り込むときに名前を変換せずに済むよう、こちらを正としている。",
+    "stat_map が内部プロパティ名と core.stats.Stats のフィールド名を対応させる。"
+  ],
+
+  "stat_map": {
+    "HPDelta": "hp_flat",
+    "HPAddedRatio": "hp_pct",
+    "AttackDelta": "atk_flat",
+    "AttackAddedRatio": "atk_pct",
+    "DefenceDelta": "def_flat",
+    "DefenceAddedRatio": "def_pct",
+    "SpeedDelta": "spd_flat",
+    "CriticalChanceBase": "crit_rate",
+    "CriticalDamageBase": "crit_dmg",
+    "StatusProbabilityBase": "effect_hit",
+    "StatusResistanceBase": "effect_res",
+    "BreakDamageAddedRatioBase": "break_effect",
+    "SPRatioBase": "energy_regen",
+    "HealRatioBase": "healing_boost",
+    "PhysicalAddedRatio": "dmg_physical",
+    "FireAddedRatio": "dmg_fire",
+    "IceAddedRatio": "dmg_ice",
+    "ThunderAddedRatio": "dmg_lightning",
+    "WindAddedRatio": "dmg_wind",
+    "QuantumAddedRatio": "dmg_quantum",
+    "ImaginaryAddedRatio": "dmg_imaginary"
+  },
+
+  "_slots_comment": [
+    "部位ごとに選べるメインステータスと、5★ +15 での値。",
+    "head と hands は固定。残り4部位は入手時に抽選される。",
+    "割合系は小数（0.432 = 43.2%）で持つ。"
+  ],
+  "slots": {
+    "head": {
+      "label": "頭",
+      "main_options": { "HPDelta": 705.6 }
+    },
+    "hands": {
+      "label": "手",
+      "main_options": { "AttackDelta": 352.8 }
+    },
+    "body": {
+      "label": "胴",
+      "main_options": {
+        "HPAddedRatio": 0.432,
+        "AttackAddedRatio": 0.432,
+        "DefenceAddedRatio": 0.540,
+        "CriticalChanceBase": 0.324,
+        "CriticalDamageBase": 0.648,
+        "HealRatioBase": 0.3456,
+        "StatusProbabilityBase": 0.432
+      }
+    },
+    "feet": {
+      "label": "脚",
+      "main_options": {
+        "HPAddedRatio": 0.432,
+        "AttackAddedRatio": 0.432,
+        "DefenceAddedRatio": 0.540,
+        "SpeedDelta": 25.032
+      }
+    },
+    "sphere": {
+      "label": "オーナメント（次元球）",
+      "main_options": {
+        "HPAddedRatio": 0.432,
+        "AttackAddedRatio": 0.432,
+        "DefenceAddedRatio": 0.540,
+        "PhysicalAddedRatio": 0.3888,
+        "FireAddedRatio": 0.3888,
+        "IceAddedRatio": 0.3888,
+        "ThunderAddedRatio": 0.3888,
+        "WindAddedRatio": 0.3888,
+        "QuantumAddedRatio": 0.3888,
+        "ImaginaryAddedRatio": 0.3888
+      }
+    },
+    "rope": {
+      "label": "オーナメント（連結縄）",
+      "main_options": {
+        "HPAddedRatio": 0.432,
+        "AttackAddedRatio": 0.432,
+        "DefenceAddedRatio": 0.540,
+        "BreakDamageAddedRatioBase": 0.648,
+        "SPRatioBase": 0.1944
+      }
+    }
+  },
+
+  "_substat_comment": [
+    "サブステータス1回分のロール値（5★）。",
+    "high が最大ロール、mid = high×0.9、low = high×0.8。",
+    "ゲーム内表示は切り捨てられるため、表示値（CRIT DMG 6.5% など）とは僅かにずれる。",
+    "計算にはこちらの丸めない値を使う。"
+  ],
+  "substat_rolls": {
+    "HPDelta": 42.34,
+    "HPAddedRatio": 0.0432,
+    "AttackDelta": 21.17,
+    "AttackAddedRatio": 0.0432,
+    "DefenceDelta": 21.17,
+    "DefenceAddedRatio": 0.0540,
+    "SpeedDelta": 2.6,
+    "CriticalChanceBase": 0.0324,
+    "CriticalDamageBase": 0.0648,
+    "StatusProbabilityBase": 0.0432,
+    "StatusResistanceBase": 0.0432,
+    "BreakDamageAddedRatioBase": 0.0648
+  },
+  "roll_quality": {
+    "high": 1.0,
+    "mid": 0.9,
+    "low": 0.8
+  },
+
+  "_builds_comment": [
+    "名前付きのビルド。2通りの書き方に対応する。",
+    "  stats  : Stats のフィールド名で直接指定する（手置きの値）",
+    "  mains / substats : 部位のメインと、サブのロール数から組み立てる",
+    "既存の3つは以前から使っている手置きの値をそのまま残してある（結果を変えないため）。",
+    "新しく足すものは mains / substats 形式で書くと、実際に到達可能な値になる。"
+  ],
+  "builds": {
+    "ATK_CRIT": {
+      "label": "攻撃力参照のアタッカー向け（セイバー）",
+      "stats": { "atk_pct": 0.43, "atk_flat": 352, "crit_dmg": 0.647, "spd_flat": 25 }
+    },
+    "HP_CRIT": {
+      "label": "HP参照のキャラ向け（トリビー、フォフォ、刃）",
+      "stats": { "hp_pct": 0.43, "hp_flat": 705, "crit_dmg": 0.647, "spd_flat": 25 }
+    },
+    "HP_SPEED": {
+      "label": "速度を優先する型（比較用）",
+      "stats": { "hp_pct": 0.43, "hp_flat": 705, "crit_dmg": 0.324, "spd_flat": 45 }
+    },
+
+    "ATK_CRIT_FULL": {
+      "label": "攻撃力型・会心特化（部位から組み立てた例）",
+      "mains": {
+        "head": "HPDelta",
+        "hands": "AttackDelta",
+        "body": "CriticalDamageBase",
+        "feet": "AttackAddedRatio",
+        "sphere": "WindAddedRatio",
+        "rope": "AttackAddedRatio"
+      },
+      "substats": {
+        "CriticalChanceBase": 18,
+        "CriticalDamageBase": 8,
+        "AttackAddedRatio": 6,
+        "SpeedDelta": 2.5
+      }
+    },
+    "HP_CRIT_FULL": {
+      "label": "HP型・会心特化（部位から組み立てた例）",
+      "mains": {
+        "head": "HPDelta",
+        "hands": "AttackDelta",
+        "body": "CriticalChanceBase",
+        "feet": "SpeedDelta",
+        "sphere": "HPAddedRatio",
+        "rope": "SPRatioBase"
+      },
+      "substats": {
+        "CriticalChanceBase": 18,
+        "CriticalDamageBase": 8,
+        "HPAddedRatio": 6,
+        "SpeedDelta": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+user_data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+/web/node_modules/
+/web/tsconfig.tsbuildinfo
+/uv.lock
+
+# 個人の取り込みデータと実行時の出力
+/sabersim/gear/data/enka/
+/sabersim/log/
+*.pkl
+
+# 公式原文と内部作業ファイル
+/sabersim/docs/content/characters/*/official/
+/sabersim/docs/content/characters/official_index.json
+/docs/codex_*
+/sabersim/docs/CLAUDE_HANDOFF_*.md
+/sabersim/docs/CLAUDE_REPLY_*.md
+CLAUDE.md
+AGENTS.md
+/experiments/
+/main.py

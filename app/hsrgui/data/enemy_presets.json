@@ -1,0 +1,25 @@
+{
+ "_comment": "組み込みの敵プリセット。実在のボスの数値は検証済みの出典が無いため入れていない。『目安』と付いたものは探索の練習用の汎用値で、実際の敵とは一致しない。複製して編集できる。",
+ "presets": [
+  {"id": "builtin-sabersim-standard", "name": "sabersim 標準の敵", "category": "mob",
+   "note": "sabersim の hsr_sim と同じ形（速度158・Lv80・靭性300・風/炎弱点）。HPはサンプルに合わせて150万",
+   "_source": "sabersim/hsr_sim.py",
+   "enemy": {"name": "", "hp": 1500000, "spd": 158, "level": 80, "max_toughness": 300,
+             "weaknesses": ["wind", "fire"], "res": {}, "flat_damage": 2500}},
+  {"id": "builtin-boss-single", "name": "単体ボス（汎用・目安）", "category": "boss",
+   "note": "HP500万・速度132・靭性480。初回起動時のサンプル『単体ボス 5M』と同じ値",
+   "_source": "app/hsrgui/storage.py default_workspace",
+   "enemy": {"name": "", "hp": 5000000, "spd": 132, "level": 80, "max_toughness": 480,
+             "weaknesses": ["wind", "fire"], "res": {}, "flat_damage": 2500}},
+  {"id": "builtin-elite-fast", "name": "高速エリート（汎用・目安）", "category": "elite",
+   "note": "速度が高く行動回数の多い敵の練習用。HP200万・速度180・靭性360",
+   "_source": "汎用値",
+   "enemy": {"name": "", "hp": 2000000, "spd": 180, "level": 80, "max_toughness": 360,
+             "weaknesses": ["wind", "fire"], "res": {}, "flat_damage": 2500}},
+  {"id": "builtin-mob-light", "name": "雑魚（汎用・目安）", "category": "mob",
+   "note": "全体攻撃の巻き込み用。HP40万・速度120・靭性100",
+   "_source": "汎用値",
+   "enemy": {"name": "", "hp": 400000, "spd": 120, "level": 80, "max_toughness": 100,
+             "weaknesses": ["wind", "fire"], "res": {}, "flat_damage": 2500}}
+ ]
+}

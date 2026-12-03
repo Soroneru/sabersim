@@ -1,0 +1,12 @@
+[project]
+name = "sabersimgui"
+version = "0.1.0"
+description = "崩壊：スターレイルの戦闘をシミュレーションし、少ない行動値での撃破手順を探索する GUI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pydantic>=2.6",
+    "httpx>=0.27",
+]
